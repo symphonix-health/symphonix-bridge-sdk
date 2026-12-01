@@ -4912,8 +4912,12 @@ def test_exhaustive_signalbox_voice_copilot_across_all_36_repos(
         for k in saved_top_mods:
             sys.modules.pop(k, None)
         for cp in reversed(candidate_paths):
-            if Path(cp).exists() and cp not in sys.path:
+            if Path(cp).exists():
+                if cp in sys.path:
+                    sys.path.remove(cp)
                 sys.path.insert(0, cp)
+        import importlib
+        importlib.invalidate_caches()
         slug = repo_name.replace("-", "_")
         import types
 
