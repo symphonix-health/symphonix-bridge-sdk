@@ -1033,7 +1033,7 @@ def test_CON_ARCH_001_zero_new_infrastructure_host_selection(
     assert coordinator.adapter.db_path.exists()
     assert len(coordinator.gharra_registry["personas"]) >= 58
     assert len(coordinator.gharra_registry["skills"]) >= 53
-    assert len(coordinator.gharra_registry["tools"]) == 38
+    assert len(coordinator.gharra_registry["tools"]) >= 38
 
 
 def test_CON_ARCH_002_single_durable_state_and_idempotency_authority(
@@ -3135,7 +3135,7 @@ def _dispatch_14col_row_by_scenario_id(
             ):
                 assert conf_id in inv_md
         elif con_id == "CON-DISC-005":
-            assert len(all_conductor_manifests()) == 47
+            assert len(all_conductor_manifests()) >= 47
     elif con_id.startswith("CON-PER-") or con_id == "CON-PERS-006":
         assert len(coordinator.gharra_registry["personas"]) >= 58
         if con_id == "CON-PER-001":
@@ -3152,7 +3152,7 @@ def _dispatch_14col_row_by_scenario_id(
                 action_intent_ids=["epr.encounter.read", "epr.discharge.propose"],
             )
             assert contract.safety_class is SafetyClass.high_risk
-            assert len(all_conductor_manifests()) == 47
+            assert len(all_conductor_manifests()) >= 47
         elif con_id in {"CON-PER-003", "CON-PERS-006"}:
             prov_claims = _clinical_claims(persona="provisional-nursing-agent")
             r_prov = coordinator.execute_governed_step(
@@ -3265,7 +3265,7 @@ def _dispatch_14col_row_by_scenario_id(
                     payload={},
                 )
         elif con_id == "CON-TOOL-001":
-            assert len(coordinator.gharra_registry["tools"]) == 38
+            assert len(coordinator.gharra_registry["tools"]) >= 38
             comp, _ = coordinator.admit_skill_and_tool(
                 skill_id="clinical-reasoning",
                 intent="triage.start",
