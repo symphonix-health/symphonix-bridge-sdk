@@ -1094,14 +1094,18 @@ def test_CON_ARCH_003_external_inference_gateway_local_first_budget_reconciliati
 
 def test_CON_PER_001_persona_and_superpersona_registry_completeness() -> None:
     reg = load_gharra_seed_registry(WORKSPACE_ROOT)
+    # Floors, not exact counts: the GHARRA seed grows as sibling roles are
+    # registered (61 personas / 82 skills / 42 tools / 40 guardrails as of
+    # global-agent-registry f812c61c), and every prior exact-count assertion
+    # here broke on each legitimate seed growth (M69's 58->61 fix, same class).
     assert len(reg["personas"]) >= 58
     assert len(reg["skills"]) >= 53
-    assert len(reg["tools"]) == 38
-    assert len(reg["guardrails"]) == 37
+    assert len(reg["tools"]) >= 42
+    assert len(reg["guardrails"]) >= 40
     matrix_doc = (CONDUCTOR_DOCS_DIR / "persona_skill_tool_matrix.md").read_text(
         encoding="utf-8"
     )
-    assert "58" in matrix_doc and "146" in matrix_doc
+    assert "61" in matrix_doc and "82" in matrix_doc and "42" in matrix_doc and "40" in matrix_doc
 
 
 def test_CON_PER_002_persona_capability_to_sibling_requirement_traceability() -> None:
