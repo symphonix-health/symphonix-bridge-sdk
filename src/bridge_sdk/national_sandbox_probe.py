@@ -233,8 +233,9 @@ async def probe_national_sandbox(
         )
 
     req_headers = {"Accept": spec.content_type_prefix, **headers}
+    is_loopback = (parsed.hostname or "").lower() in {"127.0.0.1", "localhost", "::1"}
     try:
-        async with httpx.AsyncClient(timeout=timeout) as client:
+        async with httpx.AsyncClient(timeout=timeout, trust_env=not is_loopback) as client:
             resp = await client.request(spec.probe_method, endpoint_url, headers=req_headers)
     except Exception as exc:
         return NationalSandboxProbeResult(

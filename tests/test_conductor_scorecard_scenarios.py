@@ -5730,12 +5730,14 @@ def test_conductor_headed_browser_bullettrain_and_all_sibling_workbenches_e2e(
     thread = threading.Thread(target=server.run, daemon=True)
     thread.start()
 
+    import time
     import urllib.request
 
+    _loopback_opener = urllib.request.build_opener(urllib.request.ProxyHandler({}))
     base_url = f"http://127.0.0.1:{port}"
     for _ in range(50):
         try:
-            with urllib.request.urlopen(
+            with _loopback_opener.open(
                 f"{base_url}/estate/BulletTrain/api/v1/million-cohort/summary",
                 timeout=1.0,
             ) as r:
@@ -5746,7 +5748,7 @@ def test_conductor_headed_browser_bullettrain_and_all_sibling_workbenches_e2e(
 
     # Verify all 51 mounted HTTP endpoints respond with HTTP 200 before opening the headed browser
     for r_name in sorted(SIBLING_ROUTER_PATHS.keys()):
-        with urllib.request.urlopen(
+        with _loopback_opener.open(
             f"{base_url}/estate/{r_name}/api/v1/million-cohort/summary",
             timeout=2.0,
         ) as resp:
@@ -5968,9 +5970,11 @@ def test_conductor_headed_browser_gharra_and_helixcare_network_topology_e2e() ->
         "NEXUS_WAVE8_WORKSTATION_URL", f"http://{host}:{wave8_port}"
     )
 
+    _loopback_opener = urllib.request.build_opener(urllib.request.ProxyHandler({}))
+
     def _url_ok(url: str, timeout: float = 2.0) -> bool:
         try:
-            with urllib.request.urlopen(url, timeout=timeout) as resp:
+            with _loopback_opener.open(url, timeout=timeout) as resp:
                 return 200 <= resp.status < 500
         except Exception:
             return False
@@ -6312,14 +6316,14 @@ def test_conductor_headed_browser_gharra_and_helixcare_network_topology_e2e() ->
 
         def _gharra_api_has_20_agents(api_prefix: str) -> bool:
             try:
-                with urllib.request.urlopen(
+                with _loopback_opener.open(
                     f"{api_prefix}/v1/agents?limit=24", timeout=3.0
                 ) as r1:
                     if r1.status != 200:
                         return False
                     d1 = json.loads(r1.read().decode("utf-8"))
                     agents = d1.get("agents", []) if isinstance(d1, dict) else []
-                with urllib.request.urlopen(
+                with _loopback_opener.open(
                     f"{api_prefix}/v1/registries", timeout=3.0
                 ) as r2:
                     if r2.status != 200:
@@ -6428,7 +6432,7 @@ def test_conductor_headed_browser_gharra_and_helixcare_network_topology_e2e() ->
 
         def _cc_has_30_agents(base_url: str) -> bool:
             try:
-                with urllib.request.urlopen(
+                with _loopback_opener.open(
                     f"{base_url}/api/agents", timeout=3.0
                 ) as resp:
                     if resp.status != 200:
