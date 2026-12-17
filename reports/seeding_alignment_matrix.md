@@ -1,298 +1,342 @@
 # Seeding Alignment Gate Result
 
-- **Decision**: PARTIAL -- NOT APPROVED
-- **Functional testing permitted**: NO
-- **Rationale**: Some alignment present; one or more use cases lack a traceable seed record. Promote to PASS by extending the matrix and seed.
-- **Measured at**: 2026-08-05T10:06:36.459897+00:00
-- **Measured commit**: 41560854fd0438c1f554b59a832b2eac67a7ec62
-- **Gate commit**: c431d032072ebd1333c0c5f3ea9fd59bf7c1beec
+- **Decision**: PASS
+- **Functional testing permitted**: YES
+- **Rationale**: Every matrix row aligned; functional testing may proceed.
+- **Measured at**: 2026-12-17T13:01:46.357579+00:00
+- **Measured commit**: b28f04af2d091439afc2df2ae3d87da1c8665f72
+- **Worktree at measurement**: DIRTY -- this verdict reflects uncommitted local edits, not the commit above.
+- **Gate commit**: d5d65cc42dd77f0f85a24a785aa1b14ba1b10cb5
 
 ## Inspected paths
-- project_dir: `<WORKSPACE_ROOT>\symphonix-bridge-sdk`
-- requirements: `<WORKSPACE_ROOT>\symphonix-bridge-sdk\docs\REQUIREMENTS.md`
-- requirements_all: `<WORKSPACE_ROOT>\symphonix-bridge-sdk\docs\REQUIREMENTS.md;<WORKSPACE_ROOT>\symphonix-bridge-sdk\tests\harness\requirements_superset.json`
+- project_dir: `C:\w\bsdk-82`
+- requirements: `C:\w\bsdk-82\docs\REQUIREMENTS.md`
+- requirements_all: `C:\w\bsdk-82\docs\REQUIREMENTS.md;C:\w\bsdk-82\docs\REQUIREMENTS_SUPERSET.md;C:\w\bsdk-82\tests\harness\requirements_superset.json`
 - spec: `(none)`
-- matrices: `<WORKSPACE_ROOT>\symphonix-bridge-sdk\tests\harness\json_matrices`
-- matrices_all: `<WORKSPACE_ROOT>\symphonix-bridge-sdk\tests\harness\json_matrices;<WORKSPACE_ROOT>\symphonix-bridge-sdk\tests\harness\canonical_matrices;<WORKSPACE_ROOT>\symphonix-bridge-sdk\tests\harness`
-- seed: `<WORKSPACE_ROOT>\symphonix-bridge-sdk\src\seed.py`
+- matrices: `C:\w\bsdk-82\tests\harness\json_matrices`
+- matrices_all: `C:\w\bsdk-82\tests\harness\json_matrices;C:\w\bsdk-82\tests\harness\canonical_matrices;C:\w\bsdk-82\tests\harness`
+- seed: `C:\w\bsdk-82\src\seed.py`
 
 ## Alignment matrix (summary)
 
 | Status | Requirement | Use case | Seed entities | Issue |
 |---|---|---|---|---|
-| PARTIAL | DS-001 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-002 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-003 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-101 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-102 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-103 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-104 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-105 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-106 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-107 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-108 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-109 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-110 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-111 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-112 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-113 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-114 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-115 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-116 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-117 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-118 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-119 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-120 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-121 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-122 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-123 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-124 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-125 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-126 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-127 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-128 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-129 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-130 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-131 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-132 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-133 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-134 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-135 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-136 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-137 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-138 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-139 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-140 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-141 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-142 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-143 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-144 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-145 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-146 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-147 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-148 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-149 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-150 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-151 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-152 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-153 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-154 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-155 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-156 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-157 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-158 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-159 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-160 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-161 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-162 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-163 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-164 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-165 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-166 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-167 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-168 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-169 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-170 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-171 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-172 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-173 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-174 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-175 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-176 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-177 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-178 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-179 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-180 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-181 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-182 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-183 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-184 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-185 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-186 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-187 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-188 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-189 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-190 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-191 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-192 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-193 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-194 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-195 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | DS-196 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | FR-001 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | FR-002 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | FR-003 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | FR-004 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | FR-005 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | FR-006 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | FR-007 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | FR-008 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | FR-009 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | FR-010 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | FR-011 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | FR-012 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | FR-013 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | FR-014 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | FR-015 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | FR-016 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | NFR-001 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | NFR-002 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | NFR-CO-001 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | NFR-CO-002 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | NFR-FL-001 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | NFR-FL-002 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | NFR-IC-001 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | NFR-MA-001 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | NFR-MA-002 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | NFR-MA-003 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | NFR-MA-004 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | NFR-PE-001 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | NFR-RE-001 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | NFR-RE-002 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | NFR-RE-003 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | NFR-SA-001 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | NFR-SA-002 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | NFR-SE-001 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | NFR-SE-002 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | NFR-SE-003 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | NFR-SE-004 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | NFR-SE-005 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | SPID-FR-001 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | SPID-FR-001 | patient_identity_POS_0001 | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | SPID-FR-002 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | SPID-FR-002 | patient_identity_POS_0001 | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | SPID-FR-003 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | SPID-FR-003 | patient_identity_POS_0001 | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | SPID-FR-004 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | SPID-FR-004 | patient_identity_POS_0001 | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | SPID-FR-005 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | SPID-FR-005 | patient_identity_POS_0003 | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | SPID-FR-006 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | SPID-FR-006 | patient_identity_POS_0001 | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | SPID-FR-007 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | SPID-FR-007 | patient_identity_POS_0002 | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | SPID-FR-008 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | SPID-FR-008 | patient_identity_NEG_0004 | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | SPID-FR-009 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | SPID-FR-009 | patient_identity_POS_0002 | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | SPID-FR-010 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | SPID-FR-010 | patient_identity_EDG_0005 | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | SPID-FR-011 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | SPID-FR-011 | patient_identity_EDG_0005 | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | SPID-FR-012 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | SPID-FR-012 | patient_identity_EDG_0006 | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | SPID-FR-013 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | SPID-FR-013 | patient_identity_EDG_0007 | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | SPID-FR-014 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | SPID-FR-014 | patient_identity_POS_0001 | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | SPID-FR-015 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | SPID-FR-015 | patient_identity_EDG_0005 | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | SPID-FR-016 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | SPID-FR-016 | patient_identity_EDG_0008 | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | SPID-NFR-001 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | SPID-NFR-001 | patient_identity_EDG_0006 | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | SPID-NFR-002 | (requirements-matrix) | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
-| PARTIAL | SPID-NFR-002 | patient_identity_POS_0010 | - | No seed record whose name resembles the requirement or use case found; partial alignment until traced. |
+| PASS | BSDK-001 | COND_POS_0001_CON_DISC_001 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0001_CON_DISC_001 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-001 | SYS1_POS_0001 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0001 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-001 | compliance_policy_EDG_0100 | - | Use case compliance_policy_EDG_0100 is a non-seed control artefact; seed data is not the validation surface for this req |
 | PASS | BSDK-001 | compliance_policy_POS_0001 | - | Use case compliance_policy_POS_0001 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-002 | COND_POS_0002_CON_DISC_002 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0002_CON_DISC_002 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-002 | SYS1_POS_0002 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0002 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-002 | compliance_policy_POS_0002 | - | Use case compliance_policy_POS_0002 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-003 | COND_POS_0003_CON_DISC_003 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0003_CON_DISC_003 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-003 | SYS1_POS_0003 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0003 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-003 | compliance_policy_POS_0003 | - | Use case compliance_policy_POS_0003 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-101 | COND_POS_0004_CON_DISC_004 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0004_CON_DISC_004 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-101 | SYS1_POS_0004 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0004 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-101 | compliance_policy_POS_0004 | - | Use case compliance_policy_POS_0004 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-102 | COND_POS_0005_CON_SIB_001 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0005_CON_SIB_001 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-102 | SYS1_POS_0005 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0005 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-102 | compliance_policy_POS_0005 | - | Use case compliance_policy_POS_0005 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-103 | COND_POS_0006_CON_SIB_002 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0006_CON_SIB_002 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-103 | SYS1_POS_0006 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0006 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-103 | compliance_policy_POS_0006 | - | Use case compliance_policy_POS_0006 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-104 | COND_POS_0007_CON_SIB_003 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0007_CON_SIB_003 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-104 | SYS1_POS_0007 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0007 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-104 | compliance_policy_POS_0007 | - | Use case compliance_policy_POS_0007 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-105 | COND_POS_0008_CON_SIB_004 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0008_CON_SIB_004 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-105 | SYS1_POS_0008 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0008 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-105 | compliance_policy_POS_0008 | - | Use case compliance_policy_POS_0008 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-106 | COND_POS_0009_CON_SIB_005 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0009_CON_SIB_005 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-106 | SYS1_POS_0009 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0009 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-106 | compliance_policy_POS_0009 | - | Use case compliance_policy_POS_0009 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-107 | COND_EDG_0010_CON_SIB_006 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_EDG_0010_CON_SIB_006 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-107 | SYS1_POS_0010 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0010 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-107 | compliance_policy_POS_0010 | - | Use case compliance_policy_POS_0010 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-108 | COND_EDG_0011_CON_SIB_007 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_EDG_0011_CON_SIB_007 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-108 | SYS1_POS_0011 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0011 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-108 | compliance_policy_POS_0011 | - | Use case compliance_policy_POS_0011 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-109 | COND_POS_0012_CON_SIB_008 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0012_CON_SIB_008 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-109 | SYS1_POS_0012 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0012 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-109 | compliance_policy_POS_0012 | - | Use case compliance_policy_POS_0012 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-110 | COND_POS_0013_CON_SIB_009 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0013_CON_SIB_009 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-110 | SYS1_POS_0013 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0013 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-110 | compliance_policy_POS_0013 | - | Use case compliance_policy_POS_0013 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-111 | COND_POS_0014_CON_SIB_010 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0014_CON_SIB_010 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-111 | SYS1_POS_0014 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0014 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-111 | compliance_policy_POS_0014 | - | Use case compliance_policy_POS_0014 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-112 | COND_POS_0015_CON_SIB_011 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0015_CON_SIB_011 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-112 | SYS1_POS_0015 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0015 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-112 | compliance_policy_POS_0015 | - | Use case compliance_policy_POS_0015 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-113 | COND_POS_0016_CON_PER_001 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0016_CON_PER_001 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-113 | SYS1_POS_0016 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0016 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-113 | compliance_policy_POS_0016 | - | Use case compliance_policy_POS_0016 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-114 | COND_POS_0017_CON_PER_002 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0017_CON_PER_002 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-114 | SYS1_POS_0017 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0017 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-114 | compliance_policy_POS_0017 | - | Use case compliance_policy_POS_0017 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-115 | COND_POS_0018_CON_PER_003 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0018_CON_PER_003 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-115 | SYS1_POS_0018 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0018 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-115 | compliance_policy_POS_0018 | - | Use case compliance_policy_POS_0018 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-116 | COND_NEG_0019_CON_PER_004 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_NEG_0019_CON_PER_004 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-116 | SYS1_POS_0019 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0019 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-116 | compliance_policy_POS_0019 | - | Use case compliance_policy_POS_0019 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-117 | COND_POS_0020_CON_ARCH_001 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0020_CON_ARCH_001 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-117 | SYS1_POS_0020 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0020 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-117 | compliance_policy_POS_0020 | - | Use case compliance_policy_POS_0020 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-118 | COND_POS_0021_CON_ARCH_002 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0021_CON_ARCH_002 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-118 | SYS1_POS_0021 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0021 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-118 | compliance_policy_POS_0021 | - | Use case compliance_policy_POS_0021 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-119 | COND_POS_0022_CON_REQ_001 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0022_CON_REQ_001 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-119 | SYS1_POS_0022 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0022 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-119 | compliance_policy_POS_0022 | - | Use case compliance_policy_POS_0022 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-120 | COND_POS_0023_CON_REQ_002 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0023_CON_REQ_002 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-120 | SYS1_POS_0023 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0023 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-120 | compliance_policy_POS_0023 | - | Use case compliance_policy_POS_0023 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-121 | COND_POS_0024_CON_SKL_001 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0024_CON_SKL_001 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-121 | SYS1_POS_0024 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0024 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-121 | compliance_policy_POS_0024 | - | Use case compliance_policy_POS_0024 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-122 | COND_POS_0025_CON_SKL_002 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0025_CON_SKL_002 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-122 | SYS1_POS_0025 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0025 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-122 | compliance_policy_POS_0025 | - | Use case compliance_policy_POS_0025 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-123 | COND_NEG_0026_CON_SKL_003 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_NEG_0026_CON_SKL_003 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-123 | SYS1_POS_0026 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0026 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-123 | compliance_policy_POS_0026 | - | Use case compliance_policy_POS_0026 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-124 | COND_EDG_0027_CON_SKL_004 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_EDG_0027_CON_SKL_004 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-124 | SYS1_POS_0027 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0027 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-124 | compliance_policy_POS_0027 | - | Use case compliance_policy_POS_0027 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-125 | COND_POS_0028_CON_TOOL_001 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0028_CON_TOOL_001 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-125 | SYS1_POS_0028 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0028 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-125 | compliance_policy_POS_0028 | - | Use case compliance_policy_POS_0028 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-126 | COND_NEG_0029_CON_TOOL_002 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_NEG_0029_CON_TOOL_002 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-126 | SYS1_POS_0029 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0029 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-126 | compliance_policy_POS_0029 | - | Use case compliance_policy_POS_0029 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-127 | COND_NEG_0030_CON_TOOL_003 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_NEG_0030_CON_TOOL_003 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-127 | SYS1_POS_0030 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0030 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-127 | compliance_policy_POS_0030 | - | Use case compliance_policy_POS_0030 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-128 | COND_NEG_0031_CON_TOOL_004 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_NEG_0031_CON_TOOL_004 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-128 | SYS1_POS_0031 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0031 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-128 | compliance_policy_POS_0031 | - | Use case compliance_policy_POS_0031 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-129 | COND_POS_0032_CON_RES_001 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0032_CON_RES_001 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-129 | SYS1_POS_0032 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0032 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-129 | compliance_policy_POS_0032 | - | Use case compliance_policy_POS_0032 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-130 | COND_POS_0033_CON_RES_002 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0033_CON_RES_002 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-130 | SYS1_POS_0033 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0033 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-130 | compliance_policy_POS_0033 | - | Use case compliance_policy_POS_0033 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-131 | COND_NEG_0034_CON_RES_003 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_NEG_0034_CON_RES_003 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-131 | SYS1_POS_0034 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0034 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-131 | compliance_policy_POS_0034 | - | Use case compliance_policy_POS_0034 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-132 | COND_POS_0035_CON_RES_004 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0035_CON_RES_004 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-132 | SYS1_POS_0035 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0035 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-132 | compliance_policy_POS_0035 | - | Use case compliance_policy_POS_0035 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-133 | COND_POS_0036_CON_RES_005 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0036_CON_RES_005 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-133 | SYS1_POS_0036 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0036 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-133 | compliance_policy_POS_0036 | - | Use case compliance_policy_POS_0036 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-134 | COND_NEG_0037_CON_RES_006 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_NEG_0037_CON_RES_006 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-134 | SYS1_POS_0037 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0037 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-134 | compliance_policy_POS_0037 | - | Use case compliance_policy_POS_0037 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-135 | COND_NEG_0038_CON_RES_007 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_NEG_0038_CON_RES_007 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-135 | SYS1_POS_0038 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0038 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-135 | compliance_policy_POS_0038 | - | Use case compliance_policy_POS_0038 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-136 | COND_POS_0039_CON_RES_008 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0039_CON_RES_008 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-136 | SYS1_POS_0039 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0039 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-136 | compliance_policy_POS_0039 | - | Use case compliance_policy_POS_0039 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-137 | COND_POS_0040_CON_RES_009 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0040_CON_RES_009 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-137 | SYS1_POS_0040 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0040 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-137 | compliance_policy_POS_0040 | - | Use case compliance_policy_POS_0040 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-138 | COND_POS_0041_CON_DUR_001 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0041_CON_DUR_001 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-138 | SYS1_POS_0041 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0041 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-138 | compliance_policy_POS_0041 | - | Use case compliance_policy_POS_0041 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-139 | COND_EDG_0042_CON_DUR_002 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_EDG_0042_CON_DUR_002 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-139 | SYS1_POS_0042 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0042 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-139 | compliance_policy_POS_0042 | - | Use case compliance_policy_POS_0042 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-140 | COND_POS_0043_CON_DUR_003 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0043_CON_DUR_003 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-140 | SYS1_POS_0043 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0043 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-140 | compliance_policy_POS_0043 | - | Use case compliance_policy_POS_0043 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-141 | COND_EDG_0044_CON_DUR_004 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_EDG_0044_CON_DUR_004 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-141 | SYS1_POS_0044 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0044 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-141 | compliance_policy_POS_0044 | - | Use case compliance_policy_POS_0044 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-142 | COND_NEG_0045_CON_AUTH_001 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_NEG_0045_CON_AUTH_001 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-142 | SYS1_POS_0045 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0045 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-142 | compliance_policy_POS_0045 | - | Use case compliance_policy_POS_0045 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-143 | COND_POS_0046_CON_AUTH_002 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0046_CON_AUTH_002 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-143 | SYS1_POS_0046 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0046 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-143 | compliance_policy_POS_0046 | - | Use case compliance_policy_POS_0046 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-144 | COND_POS_0047_CON_AUTH_003 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0047_CON_AUTH_003 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-144 | SYS1_POS_0047 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0047 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-144 | compliance_policy_POS_0047 | - | Use case compliance_policy_POS_0047 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-145 | COND_POS_0048_CON_OBS_001 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0048_CON_OBS_001 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-145 | SYS1_POS_0048 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0048 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-145 | compliance_policy_POS_0048 | - | Use case compliance_policy_POS_0048 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-146 | COND_POS_0049_CON_OBS_002 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0049_CON_OBS_002 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-146 | SYS1_POS_0049 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0049 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-146 | compliance_policy_POS_0049 | - | Use case compliance_policy_POS_0049 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-147 | COND_POS_0050_CON_LIVE_001 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0050_CON_LIVE_001 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-147 | SYS1_POS_0050 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0050 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-147 | compliance_policy_POS_0050 | - | Use case compliance_policy_POS_0050 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-148 | COND_NEG_0051_CON_LIVE_002 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_NEG_0051_CON_LIVE_002 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-148 | SYS1_POS_0051 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0051 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-148 | compliance_policy_POS_0051 | - | Use case compliance_policy_POS_0051 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-149 | COND_POS_0052_CON_LIVE_003 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0052_CON_LIVE_003 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-149 | SYS1_POS_0052 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0052 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-149 | compliance_policy_POS_0052 | - | Use case compliance_policy_POS_0052 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-150 | COND_POS_0053_CON_PERF_001 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0053_CON_PERF_001 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-150 | SYS1_POS_0053 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0053 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-150 | compliance_policy_POS_0053 | - | Use case compliance_policy_POS_0053 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-151 | COND_POS_0054_CON_PERF_002 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0054_CON_PERF_002 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-151 | SYS1_POS_0054 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0054 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-151 | compliance_policy_POS_0054 | - | Use case compliance_policy_POS_0054 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-152 | COND_POS_0055_CON_PROM_001 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0055_CON_PROM_001 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-152 | SYS1_POS_0055 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0055 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-152 | compliance_policy_POS_0055 | - | Use case compliance_policy_POS_0055 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-153 | COND_POS_0056_CON_PROM_002 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0056_CON_PROM_002 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-153 | SYS1_POS_0056 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0056 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-153 | compliance_policy_POS_0056 | - | Use case compliance_policy_POS_0056 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-154 | COND_POS_0057_CON_PROM_003 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0057_CON_PROM_003 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-154 | SYS1_POS_0057 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0057 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-154 | compliance_policy_POS_0057 | - | Use case compliance_policy_POS_0057 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-155 | COND_POS_0058_CON_OPS_001 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0058_CON_OPS_001 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-155 | SYS1_POS_0058 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0058 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-155 | compliance_policy_POS_0058 | - | Use case compliance_policy_POS_0058 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-156 | COND_POS_0059_CON_DISC_005 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0059_CON_DISC_005 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-156 | SYS1_POS_0059 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0059 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-156 | compliance_policy_POS_0059 | - | Use case compliance_policy_POS_0059 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-157 | COND_POS_0060_CON_SEC_004 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0060_CON_SEC_004 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-157 | SYS1_POS_0060 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0060 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-157 | compliance_policy_POS_0060 | - | Use case compliance_policy_POS_0060 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-158 | COND_POS_0061_CON_PERS_006 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0061_CON_PERS_006 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-158 | SYS1_POS_0061 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0061 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-158 | compliance_policy_POS_0061 | - | Use case compliance_policy_POS_0061 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-159 | COND_POS_0062_CON_TOOL_005 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0062_CON_TOOL_005 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-159 | SYS1_POS_0062 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0062 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-159 | compliance_policy_POS_0062 | - | Use case compliance_policy_POS_0062 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-160 | COND_POS_0063_CON_OBS_003 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0063_CON_OBS_003 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-160 | SYS1_POS_0063 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0063 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-160 | compliance_policy_POS_0063 | - | Use case compliance_policy_POS_0063 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-161 | COND_POS_0064_CON_IVA_001 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0064_CON_IVA_001 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-161 | SYS1_POS_0064 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0064 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-161 | compliance_policy_POS_0064 | - | Use case compliance_policy_POS_0064 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-162 | COND_POS_0065_CON_IVA_002 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0065_CON_IVA_002 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-162 | SYS1_POS_0065 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0065 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-162 | compliance_policy_POS_0065 | - | Use case compliance_policy_POS_0065 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-163 | COND_POS_0066_CON_IVA_003 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0066_CON_IVA_003 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-163 | SYS1_POS_0066 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0066 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-163 | compliance_policy_POS_0066 | - | Use case compliance_policy_POS_0066 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-164 | COND_POS_0067_CON_IVA_004 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0067_CON_IVA_004 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-164 | SYS1_POS_0067 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0067 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-164 | compliance_policy_POS_0067 | - | Use case compliance_policy_POS_0067 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-165 | COND_POS_0068_CON_IVA_005 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0068_CON_IVA_005 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-165 | SYS1_POS_0068 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0068 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-165 | compliance_policy_POS_0068 | - | Use case compliance_policy_POS_0068 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-166 | COND_POS_0069_CON_IVA_006 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0069_CON_IVA_006 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-166 | SYS1_POS_0069 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0069 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-166 | compliance_policy_POS_0069 | - | Use case compliance_policy_POS_0069 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-167 | COND_POS_0070_CON_IVA_007 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0070_CON_IVA_007 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-167 | SYS1_POS_0070 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0070 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-167 | compliance_policy_POS_0070 | - | Use case compliance_policy_POS_0070 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-168 | COND_POS_0071_CON_IVA_008 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0071_CON_IVA_008 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-168 | SYS1_POS_0071 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0071 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-168 | compliance_policy_POS_0071 | - | Use case compliance_policy_POS_0071 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-169 | COND_POS_0072_CON_IVA_009 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0072_CON_IVA_009 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-169 | SYS1_POS_0072 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0072 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-169 | compliance_policy_POS_0072 | - | Use case compliance_policy_POS_0072 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-170 | COND_POS_0073_CON_IVA_010 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0073_CON_IVA_010 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-170 | SYS1_POS_0073 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0073 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-170 | compliance_policy_POS_0073 | - | Use case compliance_policy_POS_0073 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-171 | COND_POS_0074_CON_SFDS_001 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0074_CON_SFDS_001 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-171 | SYS1_POS_0074 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0074 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-171 | compliance_policy_POS_0074 | - | Use case compliance_policy_POS_0074 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-172 | COND_POS_0075_CON_SFDS_002 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0075_CON_SFDS_002 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-172 | SYS1_POS_0075 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0075 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-172 | compliance_policy_POS_0075 | - | Use case compliance_policy_POS_0075 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-173 | COND_POS_0076_CON_SFDS_003 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0076_CON_SFDS_003 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-173 | SYS1_POS_0076 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0076 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-173 | compliance_policy_POS_0076 | - | Use case compliance_policy_POS_0076 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-174 | COND_POS_0077_CON_SFDS_004 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0077_CON_SFDS_004 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-174 | SYS1_POS_0077 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0077 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-174 | compliance_policy_POS_0077 | - | Use case compliance_policy_POS_0077 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-175 | COND_POS_0078_CON_SFDS_005 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0078_CON_SFDS_005 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-175 | SYS1_POS_0078 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0078 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-175 | compliance_policy_POS_0078 | - | Use case compliance_policy_POS_0078 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-176 | COND_POS_0079_CON_SBX_001 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0079_CON_SBX_001 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-176 | SYS1_POS_0079 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0079 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-176 | compliance_policy_POS_0079 | - | Use case compliance_policy_POS_0079 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-177 | COND_POS_0080_CON_SBX_002 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0080_CON_SBX_002 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-177 | SYS1_POS_0080 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0080 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-177 | compliance_policy_POS_0080 | - | Use case compliance_policy_POS_0080 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-178 | COND_POS_0081_CON_SBX_003 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0081_CON_SBX_003 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-178 | SYS1_POS_0081 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0081 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-178 | compliance_policy_POS_0081 | - | Use case compliance_policy_POS_0081 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-179 | COND_POS_0082_CON_SBX_004 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0082_CON_SBX_004 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-179 | SYS1_POS_0082 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0082 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-179 | compliance_policy_POS_0082 | - | Use case compliance_policy_POS_0082 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-180 | COND_POS_0083_CON_SBX_005 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0083_CON_SBX_005 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-180 | SYS1_POS_0083 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0083 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-180 | compliance_policy_POS_0083 | - | Use case compliance_policy_POS_0083 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-181 | COND_POS_0084_CON_DAG_001 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0084_CON_DAG_001 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-181 | SYS1_POS_0084 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0084 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-181 | compliance_policy_POS_0084 | - | Use case compliance_policy_POS_0084 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-182 | COND_POS_0085_CON_DAG_002 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0085_CON_DAG_002 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-182 | SYS1_POS_0085 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_POS_0085 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-182 | compliance_policy_POS_0085 | - | Use case compliance_policy_POS_0085 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-183 | COND_POS_0086_CON_DAG_003 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0086_CON_DAG_003 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-183 | SYS1_NEG_0086 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_NEG_0086 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-183 | compliance_policy_NEG_0086 | - | Use case compliance_policy_NEG_0086 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-184 | COND_POS_0087_CON_DAG_004 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0087_CON_DAG_004 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-184 | SYS1_NEG_0087 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_NEG_0087 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-184 | compliance_policy_NEG_0087 | - | Use case compliance_policy_NEG_0087 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-185 | COND_POS_0088_CON_DAG_005 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0088_CON_DAG_005 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-185 | SYS1_NEG_0088 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_NEG_0088 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-185 | compliance_policy_NEG_0088 | - | Use case compliance_policy_NEG_0088 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-186 | COND_POS_0089_CON_PEP_001 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0089_CON_PEP_001 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-186 | SYS1_NEG_0089 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_NEG_0089 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-186 | compliance_policy_NEG_0089 | - | Use case compliance_policy_NEG_0089 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-187 | COND_POS_0090_CON_PEP_002 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0090_CON_PEP_002 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-187 | SYS1_NEG_0090 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_NEG_0090 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-187 | compliance_policy_NEG_0090 | - | Use case compliance_policy_NEG_0090 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-188 | COND_POS_0091_CON_PEP_003 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0091_CON_PEP_003 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-188 | SYS1_NEG_0091 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_NEG_0091 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-188 | compliance_policy_NEG_0091 | - | Use case compliance_policy_NEG_0091 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-189 | COND_POS_0092_CON_PEP_004 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0092_CON_PEP_004 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-189 | SYS1_NEG_0092 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_NEG_0092 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-189 | compliance_policy_NEG_0092 | - | Use case compliance_policy_NEG_0092 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-190 | COND_POS_0093_CON_PEP_005 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0093_CON_PEP_005 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-190 | SYS1_NEG_0093 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_NEG_0093 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-190 | compliance_policy_NEG_0093 | - | Use case compliance_policy_NEG_0093 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-191 | COND_POS_0094_CON_FIN_001 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0094_CON_FIN_001 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-191 | SYS1_NEG_0094 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_NEG_0094 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-191 | compliance_policy_NEG_0094 | - | Use case compliance_policy_NEG_0094 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-192 | COND_POS_0095_CON_FIN_002 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0095_CON_FIN_002 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-192 | SYS1_NEG_0095 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_NEG_0095 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-192 | compliance_policy_NEG_0095 | - | Use case compliance_policy_NEG_0095 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-193 | COND_POS_0096_CON_FIN_003 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0096_CON_FIN_003 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-193 | SYS1_EDG_0096 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_EDG_0096 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-193 | compliance_policy_EDG_0096 | - | Use case compliance_policy_EDG_0096 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-194 | COND_POS_0097_CON_FIN_004 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0097_CON_FIN_004 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-194 | SYS1_EDG_0097 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_EDG_0097 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-194 | compliance_policy_EDG_0097 | - | Use case compliance_policy_EDG_0097 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-195 | COND_POS_0098_CON_GOV_001 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0098_CON_GOV_001 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-195 | SYS1_EDG_0098 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_EDG_0098 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-195 | compliance_policy_EDG_0098 | - | Use case compliance_policy_EDG_0098 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | BSDK-196 | COND_POS_0099_CON_GOV_002 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:COND_POS_0099_CON_GOV_002 | Seed records detected and named consistently with the use case. |
+| PASS | BSDK-196 | SYS1_EDG_0099 | BsdkAnyToAnyAdapterSeed, BsdkCanonicalPivotSeed, BsdkCompliancePolicyEdgeSeed, BsdkCompliancePolicyNegativeSeed, BsdkCompliancePolicyPositiveSeed, BsdkConstitutionPolicySeed, BsdkDeterministicSerialisationSeed, BsdkEnvelopeContractSeed, BsdkImportStabilityComplianceSeed, BsdkPipInstallPolicySeed, BsdkProfileConformanceSeed, BsdkR5TransitionPolicySeed, inline-scenario-fixture:SYS1_EDG_0099 | Seed records detected and named consistently with the use case. |
 | PASS | BSDK-196 | compliance_policy_EDG_0099 | - | Use case compliance_policy_EDG_0099 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | DS-001 | COND_POS_0100_CON_GOV_003 | BsdkCanonicalPivotSeed, inline-scenario-fixture:COND_POS_0100_CON_GOV_003 | Seed records detected and named consistently with the use case. |
+| PASS | DS-001 | SYS1_EDG_0100 | BsdkCanonicalPivotSeed, inline-scenario-fixture:SYS1_EDG_0100 | Seed records detected and named consistently with the use case. |
+| PASS | FR-001 | (requirements-matrix) | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | FR-002 | (requirements-matrix) | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | FR-003 | (requirements-matrix) | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | FR-004 | (requirements-matrix) | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | FR-005 | (requirements-matrix) | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | FR-006 | (requirements-matrix) | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | FR-007 | (requirements-matrix) | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | FR-008 | (requirements-matrix) | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | FR-009 | (requirements-matrix) | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | FR-010 | (requirements-matrix) | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | FR-011 | (requirements-matrix) | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | FR-012 | (requirements-matrix) | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | FR-013 | (requirements-matrix) | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | FR-014 | (requirements-matrix) | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | FR-015 | (requirements-matrix) | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | FR-016 | (requirements-matrix) | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
 | PASS | FR-BSDK-001 | compliance_policy_POS_0001 | - | Use case compliance_policy_POS_0001 is a non-seed control artefact; seed data is not the validation surface for this req |
 | PASS | FR-BSDK-001 | compliance_policy_POS_0009 | - | Use case compliance_policy_POS_0009 is a non-seed control artefact; seed data is not the validation surface for this req |
 | PASS | FR-BSDK-001 | compliance_policy_POS_0017 | - | Use case compliance_policy_POS_0017 is a non-seed control artefact; seed data is not the validation surface for this req |
@@ -383,6 +427,8 @@
 | PASS | FR-BSDK-008 | compliance_policy_POS_0064 | - | Use case compliance_policy_POS_0064 is a non-seed control artefact; seed data is not the validation surface for this req |
 | PASS | FR-BSDK-008 | compliance_policy_POS_0072 | - | Use case compliance_policy_POS_0072 is a non-seed control artefact; seed data is not the validation surface for this req |
 | PASS | FR-BSDK-008 | compliance_policy_POS_0080 | - | Use case compliance_policy_POS_0080 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | NFR-001 | (requirements-matrix) | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | NFR-002 | (requirements-matrix) | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
 | PASS | NFR-BSDK-001 | compliance_policy_NEG_0086 | - | Use case compliance_policy_NEG_0086 is a non-seed control artefact; seed data is not the validation surface for this req |
 | PASS | NFR-BSDK-001 | compliance_policy_NEG_0090 | - | Use case compliance_policy_NEG_0090 is a non-seed control artefact; seed data is not the validation surface for this req |
 | PASS | NFR-BSDK-001 | compliance_policy_NEG_0094 | - | Use case compliance_policy_NEG_0094 is a non-seed control artefact; seed data is not the validation surface for this req |
@@ -393,1569 +439,66 @@
 | PASS | NFR-BSDK-003 | compliance_policy_NEG_0092 | - | Use case compliance_policy_NEG_0092 is a non-seed control artefact; seed data is not the validation surface for this req |
 | PASS | NFR-BSDK-004 | compliance_policy_NEG_0089 | - | Use case compliance_policy_NEG_0089 is a non-seed control artefact; seed data is not the validation surface for this req |
 | PASS | NFR-BSDK-004 | compliance_policy_NEG_0093 | - | Use case compliance_policy_NEG_0093 is a non-seed control artefact; seed data is not the validation surface for this req |
+| PASS | NFR-CO-001 | (requirements-matrix) | BsdkCanonicalPivotSeed | Seed records detected and named consistently with the use case. |
+| PASS | NFR-CO-002 | (requirements-matrix) | BsdkCanonicalPivotSeed | Seed records detected and named consistently with the use case. |
+| PASS | NFR-FL-001 | (requirements-matrix) | BsdkCanonicalPivotSeed | Seed records detected and named consistently with the use case. |
+| PASS | NFR-FL-002 | (requirements-matrix) | BsdkCanonicalPivotSeed | Seed records detected and named consistently with the use case. |
+| PASS | NFR-IC-001 | (requirements-matrix) | BsdkCanonicalPivotSeed | Seed records detected and named consistently with the use case. |
+| PASS | NFR-MA-001 | (requirements-matrix) | BsdkCanonicalPivotSeed | Seed records detected and named consistently with the use case. |
+| PASS | NFR-MA-002 | (requirements-matrix) | BsdkCanonicalPivotSeed | Seed records detected and named consistently with the use case. |
+| PASS | NFR-MA-003 | (requirements-matrix) | BsdkCanonicalPivotSeed | Seed records detected and named consistently with the use case. |
+| PASS | NFR-MA-004 | (requirements-matrix) | BsdkCanonicalPivotSeed | Seed records detected and named consistently with the use case. |
+| PASS | NFR-PE-001 | (requirements-matrix) | BsdkCanonicalPivotSeed | Seed records detected and named consistently with the use case. |
+| PASS | NFR-RE-001 | (requirements-matrix) | BsdkCanonicalPivotSeed | Seed records detected and named consistently with the use case. |
+| PASS | NFR-RE-002 | (requirements-matrix) | BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | NFR-RE-003 | (requirements-matrix) | BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | NFR-SA-001 | (requirements-matrix) | BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | NFR-SA-002 | (requirements-matrix) | BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | NFR-SE-001 | (requirements-matrix) | BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | NFR-SE-002 | (requirements-matrix) | BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | NFR-SE-003 | (requirements-matrix) | BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | NFR-SE-004 | (requirements-matrix) | BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | NFR-SE-005 | (requirements-matrix) | BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | SPID-FR-001 | (requirements-matrix) | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | SPID-FR-001 | patient_identity_POS_0001 | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | SPID-FR-002 | (requirements-matrix) | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | SPID-FR-002 | patient_identity_POS_0001 | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | SPID-FR-003 | (requirements-matrix) | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | SPID-FR-003 | patient_identity_POS_0001 | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | SPID-FR-004 | (requirements-matrix) | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | SPID-FR-004 | patient_identity_POS_0001 | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | SPID-FR-005 | (requirements-matrix) | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | SPID-FR-005 | patient_identity_POS_0003 | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | SPID-FR-006 | (requirements-matrix) | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | SPID-FR-006 | patient_identity_POS_0001 | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | SPID-FR-007 | (requirements-matrix) | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | SPID-FR-007 | patient_identity_POS_0002 | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | SPID-FR-008 | (requirements-matrix) | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | SPID-FR-008 | patient_identity_NEG_0004 | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | SPID-FR-009 | (requirements-matrix) | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | SPID-FR-009 | patient_identity_POS_0002 | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | SPID-FR-010 | (requirements-matrix) | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | SPID-FR-010 | patient_identity_EDG_0005 | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | SPID-FR-011 | (requirements-matrix) | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | SPID-FR-011 | patient_identity_EDG_0005 | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | SPID-FR-012 | (requirements-matrix) | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | SPID-FR-012 | patient_identity_EDG_0006 | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | SPID-FR-013 | (requirements-matrix) | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | SPID-FR-013 | patient_identity_EDG_0007 | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | SPID-FR-014 | (requirements-matrix) | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | SPID-FR-014 | patient_identity_POS_0001 | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | SPID-FR-015 | (requirements-matrix) | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | SPID-FR-015 | patient_identity_EDG_0005 | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | SPID-FR-016 | (requirements-matrix) | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | SPID-FR-016 | patient_identity_EDG_0008 | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | SPID-NFR-001 | (requirements-matrix) | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | SPID-NFR-001 | patient_identity_EDG_0006 | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | SPID-NFR-002 | (requirements-matrix) | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
+| PASS | SPID-NFR-002 | patient_identity_POS_0010 | BsdkCanonicalPivotSeed, BsdkEnvelopeContractSeed | Seed records detected and named consistently with the use case. |
 
-## Blocking issues
-- **SAG-PARTIAL-DS-001-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-001 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-002-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-002 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-003-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-003 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-101-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-101 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-102-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-102 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-103-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-103 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-104-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-104 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-105-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-105 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-106-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-106 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-107-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-107 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-108-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-108 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-109-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-109 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-110-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-110 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-111-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-111 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-112-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-112 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-113-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-113 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-114-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-114 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-115-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-115 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-116-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-116 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-117-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-117 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-118-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-118 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-119-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-119 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-120-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-120 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-121-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-121 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-122-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-122 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-123-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-123 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-124-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-124 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-125-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-125 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-126-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-126 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-127-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-127 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-128-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-128 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-129-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-129 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-130-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-130 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-131-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-131 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-132-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-132 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-133-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-133 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-134-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-134 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-135-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-135 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-136-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-136 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-137-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-137 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-138-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-138 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-139-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-139 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-140-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-140 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-141-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-141 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-142-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-142 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-143-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-143 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-144-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-144 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-145-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-145 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-146-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-146 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-147-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-147 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-148-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-148 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-149-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-149 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-150-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-150 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-151-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-151 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-152-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-152 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-153-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-153 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-154-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-154 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-155-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-155 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-156-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-156 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-157-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-157 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-158-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-158 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-159-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-159 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-160-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-160 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-161-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-161 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-162-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-162 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-163-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-163 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-164-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-164 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-165-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-165 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-166-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-166 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-167-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-167 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-168-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-168 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-169-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-169 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-170-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-170 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-171-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-171 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-172-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-172 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-173-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-173 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-174-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-174 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-175-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-175 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-176-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-176 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-177-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-177 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-178-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-178 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-179-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-179 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-180-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-180 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-181-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-181 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-182-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-182 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-183-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-183 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-184-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-184 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-185-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-185 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-186-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-186 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-187-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-187 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-188-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-188 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-189-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-189 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-190-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-190 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-191-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-191 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-192-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-192 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-193-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-193 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-194-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-194 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-195-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-195 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-DS-196-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for DS-196 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-FR-001-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for FR-001 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-FR-002-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for FR-002 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-FR-003-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for FR-003 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-FR-004-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for FR-004 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-FR-005-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for FR-005 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-FR-006-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for FR-006 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-FR-007-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for FR-007 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-FR-008-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for FR-008 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-FR-009-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for FR-009 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-FR-010-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for FR-010 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-FR-011-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for FR-011 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-FR-012-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for FR-012 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-FR-013-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for FR-013 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-FR-014-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for FR-014 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-FR-015-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for FR-015 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-FR-016-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for FR-016 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-NFR-001-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for NFR-001 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-NFR-002-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for NFR-002 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-NFR-CO-001-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for NFR-CO-001 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-NFR-CO-002-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for NFR-CO-002 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-NFR-FL-001-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for NFR-FL-001 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-NFR-FL-002-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for NFR-FL-002 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-NFR-IC-001-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for NFR-IC-001 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-NFR-MA-001-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for NFR-MA-001 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-NFR-MA-002-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for NFR-MA-002 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-NFR-MA-003-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for NFR-MA-003 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-NFR-MA-004-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for NFR-MA-004 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-NFR-PE-001-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for NFR-PE-001 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-NFR-RE-001-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for NFR-RE-001 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-NFR-RE-002-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for NFR-RE-002 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-NFR-RE-003-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for NFR-RE-003 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-NFR-SA-001-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for NFR-SA-001 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-NFR-SA-002-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for NFR-SA-002 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-NFR-SE-001-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for NFR-SE-001 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-NFR-SE-002-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for NFR-SE-002 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-NFR-SE-003-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for NFR-SE-003 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-NFR-SE-004-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for NFR-SE-004 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-NFR-SE-005-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for NFR-SE-005 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-SPID-FR-001-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for SPID-FR-001 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-SPID-FR-001-patient_identity_POS_0001** (BLOCKER): Use case patient_identity_POS_0001 for SPID-FR-001 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-SPID-FR-002-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for SPID-FR-002 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-SPID-FR-002-patient_identity_POS_0001** (BLOCKER): Use case patient_identity_POS_0001 for SPID-FR-002 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-SPID-FR-003-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for SPID-FR-003 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-SPID-FR-003-patient_identity_POS_0001** (BLOCKER): Use case patient_identity_POS_0001 for SPID-FR-003 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-SPID-FR-004-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for SPID-FR-004 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-SPID-FR-004-patient_identity_POS_0001** (BLOCKER): Use case patient_identity_POS_0001 for SPID-FR-004 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-SPID-FR-005-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for SPID-FR-005 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-SPID-FR-005-patient_identity_POS_0003** (BLOCKER): Use case patient_identity_POS_0003 for SPID-FR-005 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-SPID-FR-006-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for SPID-FR-006 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-SPID-FR-006-patient_identity_POS_0001** (BLOCKER): Use case patient_identity_POS_0001 for SPID-FR-006 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-SPID-FR-007-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for SPID-FR-007 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-SPID-FR-007-patient_identity_POS_0002** (BLOCKER): Use case patient_identity_POS_0002 for SPID-FR-007 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-SPID-FR-008-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for SPID-FR-008 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-SPID-FR-008-patient_identity_NEG_0004** (BLOCKER): Use case patient_identity_NEG_0004 for SPID-FR-008 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-SPID-FR-009-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for SPID-FR-009 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-SPID-FR-009-patient_identity_POS_0002** (BLOCKER): Use case patient_identity_POS_0002 for SPID-FR-009 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-SPID-FR-010-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for SPID-FR-010 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-SPID-FR-010-patient_identity_EDG_0005** (BLOCKER): Use case patient_identity_EDG_0005 for SPID-FR-010 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-SPID-FR-011-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for SPID-FR-011 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-SPID-FR-011-patient_identity_EDG_0005** (BLOCKER): Use case patient_identity_EDG_0005 for SPID-FR-011 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-SPID-FR-012-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for SPID-FR-012 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-SPID-FR-012-patient_identity_EDG_0006** (BLOCKER): Use case patient_identity_EDG_0006 for SPID-FR-012 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-SPID-FR-013-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for SPID-FR-013 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-SPID-FR-013-patient_identity_EDG_0007** (BLOCKER): Use case patient_identity_EDG_0007 for SPID-FR-013 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-SPID-FR-014-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for SPID-FR-014 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-SPID-FR-014-patient_identity_POS_0001** (BLOCKER): Use case patient_identity_POS_0001 for SPID-FR-014 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-SPID-FR-015-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for SPID-FR-015 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-SPID-FR-015-patient_identity_EDG_0005** (BLOCKER): Use case patient_identity_EDG_0005 for SPID-FR-015 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-SPID-FR-016-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for SPID-FR-016 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-SPID-FR-016-patient_identity_EDG_0008** (BLOCKER): Use case patient_identity_EDG_0008 for SPID-FR-016 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-SPID-NFR-001-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for SPID-NFR-001 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-SPID-NFR-001-patient_identity_EDG_0006** (BLOCKER): Use case patient_identity_EDG_0006 for SPID-NFR-001 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-SPID-NFR-002-(requirements-matrix)** (BLOCKER): Use case (requirements-matrix) for SPID-NFR-002 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- **SAG-PARTIAL-SPID-NFR-002-patient_identity_POS_0010** (BLOCKER): Use case patient_identity_POS_0010 for SPID-NFR-002 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-
-## Partial seeding risks
-- DS-001::(requirements-matrix)
-- DS-002::(requirements-matrix)
-- DS-003::(requirements-matrix)
-- DS-101::(requirements-matrix)
-- DS-102::(requirements-matrix)
-- DS-103::(requirements-matrix)
-- DS-104::(requirements-matrix)
-- DS-105::(requirements-matrix)
-- DS-106::(requirements-matrix)
-- DS-107::(requirements-matrix)
-- DS-108::(requirements-matrix)
-- DS-109::(requirements-matrix)
-- DS-110::(requirements-matrix)
-- DS-111::(requirements-matrix)
-- DS-112::(requirements-matrix)
-- DS-113::(requirements-matrix)
-- DS-114::(requirements-matrix)
-- DS-115::(requirements-matrix)
-- DS-116::(requirements-matrix)
-- DS-117::(requirements-matrix)
-- DS-118::(requirements-matrix)
-- DS-119::(requirements-matrix)
-- DS-120::(requirements-matrix)
-- DS-121::(requirements-matrix)
-- DS-122::(requirements-matrix)
-- DS-123::(requirements-matrix)
-- DS-124::(requirements-matrix)
-- DS-125::(requirements-matrix)
-- DS-126::(requirements-matrix)
-- DS-127::(requirements-matrix)
-- DS-128::(requirements-matrix)
-- DS-129::(requirements-matrix)
-- DS-130::(requirements-matrix)
-- DS-131::(requirements-matrix)
-- DS-132::(requirements-matrix)
-- DS-133::(requirements-matrix)
-- DS-134::(requirements-matrix)
-- DS-135::(requirements-matrix)
-- DS-136::(requirements-matrix)
-- DS-137::(requirements-matrix)
-- DS-138::(requirements-matrix)
-- DS-139::(requirements-matrix)
-- DS-140::(requirements-matrix)
-- DS-141::(requirements-matrix)
-- DS-142::(requirements-matrix)
-- DS-143::(requirements-matrix)
-- DS-144::(requirements-matrix)
-- DS-145::(requirements-matrix)
-- DS-146::(requirements-matrix)
-- DS-147::(requirements-matrix)
-- DS-148::(requirements-matrix)
-- DS-149::(requirements-matrix)
-- DS-150::(requirements-matrix)
-- DS-151::(requirements-matrix)
-- DS-152::(requirements-matrix)
-- DS-153::(requirements-matrix)
-- DS-154::(requirements-matrix)
-- DS-155::(requirements-matrix)
-- DS-156::(requirements-matrix)
-- DS-157::(requirements-matrix)
-- DS-158::(requirements-matrix)
-- DS-159::(requirements-matrix)
-- DS-160::(requirements-matrix)
-- DS-161::(requirements-matrix)
-- DS-162::(requirements-matrix)
-- DS-163::(requirements-matrix)
-- DS-164::(requirements-matrix)
-- DS-165::(requirements-matrix)
-- DS-166::(requirements-matrix)
-- DS-167::(requirements-matrix)
-- DS-168::(requirements-matrix)
-- DS-169::(requirements-matrix)
-- DS-170::(requirements-matrix)
-- DS-171::(requirements-matrix)
-- DS-172::(requirements-matrix)
-- DS-173::(requirements-matrix)
-- DS-174::(requirements-matrix)
-- DS-175::(requirements-matrix)
-- DS-176::(requirements-matrix)
-- DS-177::(requirements-matrix)
-- DS-178::(requirements-matrix)
-- DS-179::(requirements-matrix)
-- DS-180::(requirements-matrix)
-- DS-181::(requirements-matrix)
-- DS-182::(requirements-matrix)
-- DS-183::(requirements-matrix)
-- DS-184::(requirements-matrix)
-- DS-185::(requirements-matrix)
-- DS-186::(requirements-matrix)
-- DS-187::(requirements-matrix)
-- DS-188::(requirements-matrix)
-- DS-189::(requirements-matrix)
-- DS-190::(requirements-matrix)
-- DS-191::(requirements-matrix)
-- DS-192::(requirements-matrix)
-- DS-193::(requirements-matrix)
-- DS-194::(requirements-matrix)
-- DS-195::(requirements-matrix)
-- DS-196::(requirements-matrix)
-- FR-001::(requirements-matrix)
-- FR-002::(requirements-matrix)
-- FR-003::(requirements-matrix)
-- FR-004::(requirements-matrix)
-- FR-005::(requirements-matrix)
-- FR-006::(requirements-matrix)
-- FR-007::(requirements-matrix)
-- FR-008::(requirements-matrix)
-- FR-009::(requirements-matrix)
-- FR-010::(requirements-matrix)
-- FR-011::(requirements-matrix)
-- FR-012::(requirements-matrix)
-- FR-013::(requirements-matrix)
-- FR-014::(requirements-matrix)
-- FR-015::(requirements-matrix)
-- FR-016::(requirements-matrix)
-- NFR-001::(requirements-matrix)
-- NFR-002::(requirements-matrix)
-- NFR-CO-001::(requirements-matrix)
-- NFR-CO-002::(requirements-matrix)
-- NFR-FL-001::(requirements-matrix)
-- NFR-FL-002::(requirements-matrix)
-- NFR-IC-001::(requirements-matrix)
-- NFR-MA-001::(requirements-matrix)
-- NFR-MA-002::(requirements-matrix)
-- NFR-MA-003::(requirements-matrix)
-- NFR-MA-004::(requirements-matrix)
-- NFR-PE-001::(requirements-matrix)
-- NFR-RE-001::(requirements-matrix)
-- NFR-RE-002::(requirements-matrix)
-- NFR-RE-003::(requirements-matrix)
-- NFR-SA-001::(requirements-matrix)
-- NFR-SA-002::(requirements-matrix)
-- NFR-SE-001::(requirements-matrix)
-- NFR-SE-002::(requirements-matrix)
-- NFR-SE-003::(requirements-matrix)
-- NFR-SE-004::(requirements-matrix)
-- NFR-SE-005::(requirements-matrix)
-- SPID-FR-001::(requirements-matrix)
-- SPID-FR-001::patient_identity_POS_0001
-- SPID-FR-002::(requirements-matrix)
-- SPID-FR-002::patient_identity_POS_0001
-- SPID-FR-003::(requirements-matrix)
-- SPID-FR-003::patient_identity_POS_0001
-- SPID-FR-004::(requirements-matrix)
-- SPID-FR-004::patient_identity_POS_0001
-- SPID-FR-005::(requirements-matrix)
-- SPID-FR-005::patient_identity_POS_0003
-- SPID-FR-006::(requirements-matrix)
-- SPID-FR-006::patient_identity_POS_0001
-- SPID-FR-007::(requirements-matrix)
-- SPID-FR-007::patient_identity_POS_0002
-- SPID-FR-008::(requirements-matrix)
-- SPID-FR-008::patient_identity_NEG_0004
-- SPID-FR-009::(requirements-matrix)
-- SPID-FR-009::patient_identity_POS_0002
-- SPID-FR-010::(requirements-matrix)
-- SPID-FR-010::patient_identity_EDG_0005
-- SPID-FR-011::(requirements-matrix)
-- SPID-FR-011::patient_identity_EDG_0005
-- SPID-FR-012::(requirements-matrix)
-- SPID-FR-012::patient_identity_EDG_0006
-- SPID-FR-013::(requirements-matrix)
-- SPID-FR-013::patient_identity_EDG_0007
-- SPID-FR-014::(requirements-matrix)
-- SPID-FR-014::patient_identity_POS_0001
-- SPID-FR-015::(requirements-matrix)
-- SPID-FR-015::patient_identity_EDG_0005
-- SPID-FR-016::(requirements-matrix)
-- SPID-FR-016::patient_identity_EDG_0008
-- SPID-NFR-001::(requirements-matrix)
-- SPID-NFR-001::patient_identity_EDG_0006
-- SPID-NFR-002::(requirements-matrix)
-- SPID-NFR-002::patient_identity_POS_0010
 
 ## Required remediation
-### SAG-PARTIAL-DS-001-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-001 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-001 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-002-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-002 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-002 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-003-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-003 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-003 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-101-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-101 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-101 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-102-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-102 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-102 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-103-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-103 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-103 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-104-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-104 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-104 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-105-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-105 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-105 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-106-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-106 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-106 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-107-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-107 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-107 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-108-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-108 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-108 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-109-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-109 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-109 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-110-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-110 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-110 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-111-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-111 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-111 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-112-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-112 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-112 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-113-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-113 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-113 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-114-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-114 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-114 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-115-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-115 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-115 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-116-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-116 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-116 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-117-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-117 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-117 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-118-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-118 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-118 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-119-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-119 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-119 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-120-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-120 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-120 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-121-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-121 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-121 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-122-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-122 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-122 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-123-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-123 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-123 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-124-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-124 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-124 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-125-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-125 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-125 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-126-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-126 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-126 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-127-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-127 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-127 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-128-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-128 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-128 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-129-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-129 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-129 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-130-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-130 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-130 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-131-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-131 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-131 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-132-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-132 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-132 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-133-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-133 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-133 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-134-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-134 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-134 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-135-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-135 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-135 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-136-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-136 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-136 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-137-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-137 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-137 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-138-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-138 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-138 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-139-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-139 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-139 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-140-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-140 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-140 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-141-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-141 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-141 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-142-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-142 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-142 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-143-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-143 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-143 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-144-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-144 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-144 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-145-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-145 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-145 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-146-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-146 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-146 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-147-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-147 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-147 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-148-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-148 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-148 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-149-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-149 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-149 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-150-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-150 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-150 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-151-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-151 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-151 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-152-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-152 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-152 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-153-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-153 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-153 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-154-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-154 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-154 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-155-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-155 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-155 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-156-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-156 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-156 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-157-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-157 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-157 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-158-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-158 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-158 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-159-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-159 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-159 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-160-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-160 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-160 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-161-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-161 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-161 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-162-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-162 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-162 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-163-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-163 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-163 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-164-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-164 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-164 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-165-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-165 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-165 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-166-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-166 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-166 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-167-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-167 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-167 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-168-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-168 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-168 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-169-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-169 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-169 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-170-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-170 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-170 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-171-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-171 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-171 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-172-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-172 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-172 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-173-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-173 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-173 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-174-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-174 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-174 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-175-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-175 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-175 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-176-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-176 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-176 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-177-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-177 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-177 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-178-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-178 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-178 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-179-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-179 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-179 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-180-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-180 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-180 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-181-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-181 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-181 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-182-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-182 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-182 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-183-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-183 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-183 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-184-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-184 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-184 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-185-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-185 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-185 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-186-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-186 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-186 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-187-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-187 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-187 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-188-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-188 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-188 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-189-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-189 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-189 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-190-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-190 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-190 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-191-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-191 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-191 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-192-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-192 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-192 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-193-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-193 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-193 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-194-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-194 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-194 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-195-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-195 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-195 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-DS-196-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for DS-196 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming DS-196 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-FR-001-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for FR-001 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming FR-001 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-FR-002-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for FR-002 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming FR-002 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-FR-003-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for FR-003 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming FR-003 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-FR-004-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for FR-004 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming FR-004 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-FR-005-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for FR-005 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming FR-005 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-FR-006-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for FR-006 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming FR-006 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-FR-007-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for FR-007 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming FR-007 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-FR-008-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for FR-008 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming FR-008 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-FR-009-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for FR-009 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming FR-009 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-FR-010-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for FR-010 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming FR-010 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-FR-011-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for FR-011 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming FR-011 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-FR-012-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for FR-012 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming FR-012 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-FR-013-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for FR-013 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming FR-013 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-FR-014-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for FR-014 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming FR-014 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-FR-015-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for FR-015 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming FR-015 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-FR-016-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for FR-016 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming FR-016 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-NFR-001-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for NFR-001 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming NFR-001 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-NFR-002-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for NFR-002 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming NFR-002 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-NFR-CO-001-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for NFR-CO-001 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming NFR-CO-001 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-NFR-CO-002-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for NFR-CO-002 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming NFR-CO-002 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-NFR-FL-001-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for NFR-FL-001 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming NFR-FL-001 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-NFR-FL-002-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for NFR-FL-002 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming NFR-FL-002 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-NFR-IC-001-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for NFR-IC-001 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming NFR-IC-001 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-NFR-MA-001-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for NFR-MA-001 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming NFR-MA-001 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-NFR-MA-002-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for NFR-MA-002 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming NFR-MA-002 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-NFR-MA-003-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for NFR-MA-003 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming NFR-MA-003 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-NFR-MA-004-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for NFR-MA-004 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming NFR-MA-004 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-NFR-PE-001-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for NFR-PE-001 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming NFR-PE-001 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-NFR-RE-001-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for NFR-RE-001 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming NFR-RE-001 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-NFR-RE-002-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for NFR-RE-002 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming NFR-RE-002 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-NFR-RE-003-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for NFR-RE-003 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming NFR-RE-003 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-NFR-SA-001-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for NFR-SA-001 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming NFR-SA-001 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-NFR-SA-002-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for NFR-SA-002 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming NFR-SA-002 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-NFR-SE-001-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for NFR-SE-001 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming NFR-SE-001 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-NFR-SE-002-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for NFR-SE-002 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming NFR-SE-002 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-NFR-SE-003-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for NFR-SE-003 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming NFR-SE-003 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-NFR-SE-004-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for NFR-SE-004 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming NFR-SE-004 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-NFR-SE-005-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for NFR-SE-005 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming NFR-SE-005 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-SPID-FR-001-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for SPID-FR-001 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming SPID-FR-001 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-SPID-FR-001-patient_identity_POS_0001
-- Severity: BLOCKER
-- Reason: Use case patient_identity_POS_0001 for SPID-FR-001 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming SPID-FR-001 / patient_identity_POS_0001, or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-SPID-FR-002-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for SPID-FR-002 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming SPID-FR-002 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-SPID-FR-002-patient_identity_POS_0001
-- Severity: BLOCKER
-- Reason: Use case patient_identity_POS_0001 for SPID-FR-002 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming SPID-FR-002 / patient_identity_POS_0001, or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-SPID-FR-003-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for SPID-FR-003 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming SPID-FR-003 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-SPID-FR-003-patient_identity_POS_0001
-- Severity: BLOCKER
-- Reason: Use case patient_identity_POS_0001 for SPID-FR-003 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming SPID-FR-003 / patient_identity_POS_0001, or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-SPID-FR-004-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for SPID-FR-004 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming SPID-FR-004 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-SPID-FR-004-patient_identity_POS_0001
-- Severity: BLOCKER
-- Reason: Use case patient_identity_POS_0001 for SPID-FR-004 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming SPID-FR-004 / patient_identity_POS_0001, or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-SPID-FR-005-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for SPID-FR-005 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming SPID-FR-005 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-SPID-FR-005-patient_identity_POS_0003
-- Severity: BLOCKER
-- Reason: Use case patient_identity_POS_0003 for SPID-FR-005 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming SPID-FR-005 / patient_identity_POS_0003, or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-SPID-FR-006-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for SPID-FR-006 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming SPID-FR-006 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-SPID-FR-006-patient_identity_POS_0001
-- Severity: BLOCKER
-- Reason: Use case patient_identity_POS_0001 for SPID-FR-006 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming SPID-FR-006 / patient_identity_POS_0001, or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-SPID-FR-007-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for SPID-FR-007 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming SPID-FR-007 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-SPID-FR-007-patient_identity_POS_0002
-- Severity: BLOCKER
-- Reason: Use case patient_identity_POS_0002 for SPID-FR-007 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming SPID-FR-007 / patient_identity_POS_0002, or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-SPID-FR-008-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for SPID-FR-008 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming SPID-FR-008 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-SPID-FR-008-patient_identity_NEG_0004
-- Severity: BLOCKER
-- Reason: Use case patient_identity_NEG_0004 for SPID-FR-008 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming SPID-FR-008 / patient_identity_NEG_0004, or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-SPID-FR-009-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for SPID-FR-009 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming SPID-FR-009 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-SPID-FR-009-patient_identity_POS_0002
-- Severity: BLOCKER
-- Reason: Use case patient_identity_POS_0002 for SPID-FR-009 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming SPID-FR-009 / patient_identity_POS_0002, or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-SPID-FR-010-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for SPID-FR-010 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming SPID-FR-010 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-SPID-FR-010-patient_identity_EDG_0005
-- Severity: BLOCKER
-- Reason: Use case patient_identity_EDG_0005 for SPID-FR-010 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming SPID-FR-010 / patient_identity_EDG_0005, or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-SPID-FR-011-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for SPID-FR-011 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming SPID-FR-011 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-SPID-FR-011-patient_identity_EDG_0005
-- Severity: BLOCKER
-- Reason: Use case patient_identity_EDG_0005 for SPID-FR-011 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming SPID-FR-011 / patient_identity_EDG_0005, or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-SPID-FR-012-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for SPID-FR-012 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming SPID-FR-012 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-SPID-FR-012-patient_identity_EDG_0006
-- Severity: BLOCKER
-- Reason: Use case patient_identity_EDG_0006 for SPID-FR-012 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming SPID-FR-012 / patient_identity_EDG_0006, or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-SPID-FR-013-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for SPID-FR-013 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming SPID-FR-013 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-SPID-FR-013-patient_identity_EDG_0007
-- Severity: BLOCKER
-- Reason: Use case patient_identity_EDG_0007 for SPID-FR-013 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming SPID-FR-013 / patient_identity_EDG_0007, or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-SPID-FR-014-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for SPID-FR-014 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming SPID-FR-014 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-SPID-FR-014-patient_identity_POS_0001
-- Severity: BLOCKER
-- Reason: Use case patient_identity_POS_0001 for SPID-FR-014 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming SPID-FR-014 / patient_identity_POS_0001, or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-SPID-FR-015-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for SPID-FR-015 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming SPID-FR-015 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-SPID-FR-015-patient_identity_EDG_0005
-- Severity: BLOCKER
-- Reason: Use case patient_identity_EDG_0005 for SPID-FR-015 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming SPID-FR-015 / patient_identity_EDG_0005, or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-SPID-FR-016-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for SPID-FR-016 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming SPID-FR-016 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-SPID-FR-016-patient_identity_EDG_0008
-- Severity: BLOCKER
-- Reason: Use case patient_identity_EDG_0008 for SPID-FR-016 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming SPID-FR-016 / patient_identity_EDG_0008, or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-SPID-NFR-001-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for SPID-NFR-001 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming SPID-NFR-001 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-SPID-NFR-001-patient_identity_EDG_0006
-- Severity: BLOCKER
-- Reason: Use case patient_identity_EDG_0006 for SPID-NFR-001 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming SPID-NFR-001 / patient_identity_EDG_0006, or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-SPID-NFR-002-(requirements-matrix)
-- Severity: BLOCKER
-- Reason: Use case (requirements-matrix) for SPID-NFR-002 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming SPID-NFR-002 / (requirements-matrix), or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
-### SAG-PARTIAL-SPID-NFR-002-patient_identity_POS_0010
-- Severity: BLOCKER
-- Reason: Use case patient_identity_POS_0010 for SPID-NFR-002 has no traceable seed record. Functional test would pass vacuously or fail at fixture setup.
-- Correction: Either label the seed record with a comment naming SPID-NFR-002 / patient_identity_POS_0010, or extend the matrix entry's required preconditions to point at the existing seed record explicitly.
-- Owner: backend / seed-author
-- Retest: Re-run the gate.
-
+(none -- gate PASS)
 
 ## Functional testing readiness statement
-Functional testing is blocked because the Seeding Alignment Gate has not passed.
+Functional testing may proceed.

@@ -911,9 +911,9 @@
       "requirement_id": "DS-001",
       "family": "MATRIX_TRACEABILITY",
       "title": "",
-      "statement": "Seeded alignment evidence for DS-001",
+      "statement": "The symphonix-bridge-sdk application SHALL satisfy DS-001 standalone StageShow/SFDS design tokens, accessibility, and full-width zero-downscroll shell controls.",
       "category": "functional",
-      "source": "seed_data/seeded_requirement_traceability.json"
+      "source": "docs/REQUIREMENTS.md"
     },
     {
       "requirement_id": "DS-002",

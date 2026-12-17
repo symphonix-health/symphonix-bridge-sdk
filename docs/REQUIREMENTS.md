@@ -43,3 +43,6 @@ Full preconditions, main flow, postconditions for UC-BSDK-001 through UC-BSDK-00
 ## Gate compatibility
 
 This file allows the canonical gate at `caid-agent/scripts/check_seeding_alignment.py` to detect requirements at its default `docs/REQUIREMENTS.md` path. Use-case fidelity remains in [USE_CASES.md](USE_CASES.md).
+
+### DS-001: Governed platform requirement DS-001
+The symphonix-bridge-sdk application SHALL satisfy DS-001 standalone StageShow/SFDS design tokens, accessibility, and full-width zero-downscroll shell controls.

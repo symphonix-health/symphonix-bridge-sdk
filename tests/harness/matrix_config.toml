@@ -12,3 +12,6 @@ out_file = "compliance-policy_scenarios.json"
 uc_sep = "underscore"
 has_crosslink = false
 default_artefact = "docs/REQUIREMENTS_SUPERSET.md"
+
+[seed]
+requirement_id_prefixes = ["DS", "SPID-FR", "SPID-NFR"]
