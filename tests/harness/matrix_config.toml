@@ -14,4 +14,4 @@ has_crosslink = false
 default_artefact = "docs/REQUIREMENTS_SUPERSET.md"
 
 [seed]
-requirement_id_prefixes = ["DS", "SPID-FR", "SPID-NFR"]
+requirement_id_prefixes = ["DS", "SPID-FR", "SPID-NFR", "BSDK"]

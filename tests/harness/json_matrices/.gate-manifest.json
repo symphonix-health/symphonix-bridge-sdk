@@ -1,0 +1,7 @@
+{
+  "files": [
+    "compliance-policy_scenarios.json",
+    "seeded_alignment_trace_scenarios.json"
+  ],
+  "rationale": "W-2 Seeding Alignment Gate scope for symphonix-bridge-sdk: exclude legacy unbound scenario files governed by matrix-integrity ratchet (no manufactured bindings)."
+}
