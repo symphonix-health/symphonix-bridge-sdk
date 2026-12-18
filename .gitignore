@@ -17,3 +17,7 @@ AGENTS.md
 graphify-out/
 outputs/
 .claude/
+
+# Generated / runtime artefacts (never commit)
+.signalbox/state/
+data/consents.jsonl
