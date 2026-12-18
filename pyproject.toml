@@ -14,7 +14,7 @@ dependencies = [
     "httpx>=0.27",
     "pydantic>=2.0",
     "fastapi>=0.115",
-    "opentelemetry-exporter-otlp>=1.24",
+    "opentelemetry-exporter-otlp>=1.45.2",
     # The opentelemetry-instrumentation-* distributions only ship pre-release
     # builds (0.XXbN); a bare ">=0.45" excludes pre-releases, so pip cannot
     # satisfy it without a global "--pre" (which then leaks unrelated
@@ -24,7 +24,7 @@ dependencies = [
     "opentelemetry-instrumentation-fastapi>=0.45b0",
     "opentelemetry-instrumentation-httpx>=0.45b0",
     "opentelemetry-instrumentation-requests>=0.45b0",
-    "opentelemetry-sdk>=1.24",
+    "opentelemetry-sdk>=1.45.2",
     "prometheus-client>=0.20",
     "python-json-logger>=2.0",
     "sentry-sdk[fastapi]>=2.0",
@@ -33,11 +33,11 @@ dependencies = [
 
 [project.optional-dependencies]
 observability = [
-    "opentelemetry-exporter-otlp>=1.24",
+    "opentelemetry-exporter-otlp>=1.45.2",
     "opentelemetry-instrumentation-fastapi>=0.45b0",
     "opentelemetry-instrumentation-httpx>=0.45b0",
     "opentelemetry-instrumentation-requests>=0.45b0",
-    "opentelemetry-sdk>=1.24",
+    "opentelemetry-sdk>=1.45.2",
     "prometheus-client>=0.20",
     "sentry-sdk[fastapi]>=2.0",
 ]
@@ -47,17 +47,22 @@ all = [
     "confluent-kafka>=2.3",
     "grpcio>=1.60",
     "websockets>=12.0",
-    "mcp>=1.0",
+    "mcp>=2.2.0",
 ]
 bullettrain = [
     "fastapi>=0.115",
     "uvicorn>=0.30",
 ]
 dev = [
-    "httpx2>=2.5.0",
+    "asyncpg>=0.30",
+    "httpx2>=2.12.0",
+    "jsonschema>=4.0",
     "pytest>=8.0",
     "pytest-asyncio>=0.23",
+    "pyyaml>=6.0.3",
     "ruff>=0.3",
+    "sqlalchemy[asyncio]>=2.0",
+    "tenacity>=8.2",
     "ulid-py>=1.1.0",
 ]
 
@@ -86,4 +91,12 @@ filterwarnings = [
     'ignore:asyncio.iscoroutinefunction:DeprecationWarning',
     'ignore::jwt.warnings.InsecureKeyLengthWarning',
     'ignore:The OpenTelemetry.*stack will be removed:DeprecationWarning:symphonix_bridge_sdk',
+]
+
+[tool.uv]
+constraint-dependencies = [
+    "PyJWT>=2.15.0",
+    "certifi>=2026.10.18",
+    "urllib3>=2.8.0",
+    "opentelemetry-api>=1.45.2",
 ]
