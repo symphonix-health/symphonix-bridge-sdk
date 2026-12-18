@@ -281,6 +281,7 @@ class ConductorDAGNode:
     depends_on: tuple[str, ...] = ()
     compensation_action: str | None = None
     is_write: bool = True
+    clinician_hitl_signoff_id: str | None = None
 
 
 @dataclass(frozen=True)
@@ -694,13 +695,26 @@ class ConductorCoordinator:
         return list(self._break_glass_audits)
 
     def register_hitl_signoff(
-        self, signoff_id: str, *, clinician_id: str, role: str = "clinician"
+        self,
+        signoff_id: str,
+        *,
+        clinician_id: str,
+        role: str = "clinician",
+        workflow_id: str | None = None,
+        intent: str | None = None,
+        patient_ref: str | None = None,
+        single_use: bool = False,
     ) -> dict[str, Any]:
         """Register an authenticated clinician HITL approval record (CON-AUTH-002)."""
         record = {
             "signoff_id": signoff_id,
             "clinician_id": clinician_id,
             "role": role,
+            "workflow_id": workflow_id,
+            "intent": intent,
+            "patient_ref": patient_ref,
+            "single_use": single_use,
+            "consumed": False,
             "recorded_at": _now_iso(),
         }
         with self._state_lock:
@@ -896,7 +910,7 @@ class ConductorCoordinator:
                 )
             self._accumulated_spend_gbp += estimated_cost_gbp
             accumulated = self._accumulated_spend_gbp
-        self._persist_runtime_kv("finops_spend_gbp", accumulated)
+            self._persist_runtime_kv("finops_spend_gbp", accumulated)
         return {
             "routing_mode": self._routing_mode,
             "selected_provider": requested_provider,
@@ -955,9 +969,17 @@ class ConductorCoordinator:
         )
 
         # Mandatory HITL check for irreversible clinical actions (CON-AUTH-002)
+        signoff_rec = (
+            self._registered_hitl_signoffs.get(clinician_hitl_signoff_id)
+            if clinician_hitl_signoff_id
+            else None
+        )
         signoff_valid = bool(
-            clinician_hitl_signoff_id
-            and clinician_hitl_signoff_id in self._registered_hitl_signoffs
+            signoff_rec is not None
+            and not signoff_rec.get("consumed", False)
+            and (signoff_rec.get("workflow_id") in (None, workflow_id))
+            and (signoff_rec.get("intent") in (None, intent))
+            and (signoff_rec.get("patient_ref") in (None, patient_ref))
         )
         if intent in CLINICAL_HITL_MANDATORY_INTENTS and not signoff_valid:
             pkg = HandoffPackage(
@@ -978,6 +1000,10 @@ class ConductorCoordinator:
                 f"Workflow '{workflow_id}' suspended to WAITING_HUMAN (needs_human_review): "
                 f"'{intent}' requires verified clinician_hitl_signoff_id (CON-AUTH-002)"
             )
+        if intent in CLINICAL_HITL_MANDATORY_INTENTS and signoff_rec is not None and signoff_rec.get("single_use"):
+            with self._state_lock:
+                signoff_rec["consumed"] = True
+                self._persist_runtime_kv(f"hitl_signoff:{clinician_hitl_signoff_id}", signoff_rec)
 
         reconciled_effect = self._downstream_effects.get(idempotency_key)
 
@@ -1090,66 +1116,101 @@ class ConductorCoordinator:
                 else:
                     executable_ready.append(node)
 
-            if len(executable_ready) > 1:
-                try:
-                    with concurrent.futures.ThreadPoolExecutor(
-                        max_workers=min(len(executable_ready), 5)
-                    ) as pool:
-                        futures = [
-                            (
-                                node,
-                                pool.submit(
-                                    self.execute_governed_step,
-                                    workflow_id,
-                                    step_id=node.step_id,
-                                    intent=node.intent,
-                                    payload=node.payload,
-                                    idempotency_key=node.idempotency_key,
-                                    claims=claims,
-                                    tenant_id=tenant_id,
-                                    token_tenant=tenant_id,
-                                    is_write=node.is_write,
-                                    fn=lambda n=node, h=step_handlers[node.step_id]: h(n),
-                                ),
+            def _compensate_on_failure(reason: str) -> None:
+                if completed:
+                    self._adapter.record(
+                        workflow_id,
+                        f"{workflow_id}:compensating:{len(completed)}",
+                        WorkflowState.compensating,
+                        payload={"reason": reason, "completed_steps": list(completed)},
+                        tenant_id=tenant_id,
+                        operator_subject=claims.persona,
+                    )
+                for done_step_id in reversed(completed):
+                    done_node = next(n for n in nodes if n.step_id == done_step_id)
+                    if done_node.compensation_action:
+                        handler_ran = False
+                        if compensation_handlers and done_step_id in compensation_handlers:
+                            compensation_handlers[done_step_id](done_node)
+                            handler_ran = True
+                        compensations.append(
+                            CompensationRecord(
+                                workflow_id=workflow_id,
+                                step_id=done_step_id,
+                                compensation_action=done_node.compensation_action,
+                                reason=reason,
+                                recorded_at=_now_iso(),
+                                status="compensated" if handler_ran else "compensation_pending",
                             )
-                            for node in executable_ready
-                        ]
-                        for node, fut in futures:
+                        )
+                self._adapter.record(
+                    workflow_id,
+                    f"{workflow_id}:escalated",
+                    WorkflowState.escalated,
+                    payload={"reason": reason, "compensations": [c.compensation_action for c in compensations]},
+                    tenant_id=tenant_id,
+                    operator_subject=claims.persona,
+                )
+
+            if len(executable_ready) > 1:
+                first_exc: BaseException | None = None
+                with concurrent.futures.ThreadPoolExecutor(
+                    max_workers=min(len(executable_ready), 5)
+                ) as pool:
+                    futures = [
+                        (
+                            node,
+                            pool.submit(
+                                self.execute_governed_step,
+                                workflow_id,
+                                step_id=node.step_id,
+                                intent=node.intent,
+                                payload=node.payload,
+                                idempotency_key=node.idempotency_key,
+                                claims=claims,
+                                tenant_id=tenant_id,
+                                token_tenant=tenant_id,
+                                is_write=node.is_write,
+                                clinician_hitl_signoff_id=node.clinician_hitl_signoff_id,
+                                fn=lambda n=node, h=step_handlers[node.step_id]: h(n),
+                            ),
+                        )
+                        for node in executable_ready
+                    ]
+                    concurrent.futures.wait([f for _, f in futures])
+                    for node, fut in futures:
+                        exc = fut.exception()
+                        if exc is not None:
+                            if first_exc is None:
+                                first_exc = exc
+                        else:
                             receipts[node.step_id] = fut.result()
                             completed.append(node.step_id)
-                except Exception:
-                    for done_step_id in reversed(completed):
-                        done_node = next(n for n in nodes if n.step_id == done_step_id)
-                        if done_node.compensation_action:
-                            if compensation_handlers and done_step_id in compensation_handlers:
-                                compensation_handlers[done_step_id](done_node)
-                            compensations.append(
-                                CompensationRecord(
-                                    workflow_id=workflow_id,
-                                    step_id=done_step_id,
-                                    compensation_action=done_node.compensation_action,
-                                    reason="parallel_branch_failed",
-                                    recorded_at=_now_iso(),
-                                )
-                            )
-                    raise
+                if first_exc is not None:
+                    _compensate_on_failure("parallel_branch_failed")
+                    raise first_exc
             else:
-                for node in executable_ready:
-                    handler = step_handlers[node.step_id]
-                    receipt = self.execute_governed_step(
-                        workflow_id,
-                        step_id=node.step_id,
-                        intent=node.intent,
-                        payload=node.payload,
-                        idempotency_key=node.idempotency_key,
-                        claims=claims,
-                        tenant_id=tenant_id,
-                        token_tenant=tenant_id,
-                        is_write=node.is_write,
-                        fn=lambda n=node, h=handler: h(n),
-                    )
-                    receipts[node.step_id] = receipt
-                    completed.append(node.step_id)
+                try:
+                    for node in executable_ready:
+                        handler = step_handlers[node.step_id]
+                        receipt = self.execute_governed_step(
+                            workflow_id,
+                            step_id=node.step_id,
+                            intent=node.intent,
+                            payload=node.payload,
+                            idempotency_key=node.idempotency_key,
+                            claims=claims,
+                            tenant_id=tenant_id,
+                            token_tenant=tenant_id,
+                            is_write=node.is_write,
+                            clinician_hitl_signoff_id=node.clinician_hitl_signoff_id,
+                            fn=lambda n=node, h=handler: h(n),
+                        )
+                        receipts[node.step_id] = receipt
+                        completed.append(node.step_id)
+                except Exception:
+                    _compensate_on_failure("step_execution_failed")
+                    raise
 
             if cancel_after_steps and cancel_after_steps.issubset(set(completed)):
                 for remaining in list(pending):
@@ -1228,7 +1289,9 @@ class ConductorCoordinator:
         """
         manifest = self._manifests.get(component)
         if manifest is None or not manifest.has(intent):
-            return ReassessmentTrigger(
+            for skill in affected_skills:
+                self.revoke_skill(skill)
+            trig = ReassessmentTrigger(
                 trigger_id=f"drift-{component}-{intent}",
                 source_type="contract_drift",
                 affected_component=component,
@@ -1238,13 +1301,15 @@ class ConductorCoordinator:
                 summary=f"Missing manifest/intent '{intent}' on component '{component}'",
                 created_at=_now_iso(),
             )
+            self._persist_runtime_kv(f"drift_trigger:{trig.trigger_id}", trig.__dict__)
+            return trig
         try:
             manifest.get(intent).validate_payload(observed_payload)
             return None
         except ManifestError as exc:
             for skill in affected_skills:
                 self.revoke_skill(skill)
-            return ReassessmentTrigger(
+            trig = ReassessmentTrigger(
                 trigger_id=f"drift-{component}-{intent}",
                 source_type="contract_drift",
                 affected_component=component,
@@ -1254,3 +1319,5 @@ class ConductorCoordinator:
                 summary=f"Schema drift detected on {component}:{intent}: {exc}",
                 created_at=_now_iso(),
             )
+            self._persist_runtime_kv(f"drift_trigger:{trig.trigger_id}", trig.__dict__)
+            return trig
