@@ -1,0 +1,28 @@
+{
+  "suite": "test_conductor_headed_browser_signalbox_driven_e2e",
+  "screenshots": [],
+  "live_dom_20_checks": {
+    "CON-IVA-001": true,
+    "CON-IVA-002": true,
+    "CON-IVA-003": true,
+    "CON-IVA-004": true,
+    "CON-IVA-005": true,
+    "CON-IVA-006": true,
+    "CON-IVA-007": true,
+    "CON-IVA-008": true,
+    "CON-IVA-009": true,
+    "CON-IVA-010": true,
+    "CON-SFDS-001": true,
+    "CON-SFDS-002": true,
+    "CON-SFDS-003": true,
+    "CON-SFDS-004": true,
+    "CON-SFDS-005": true,
+    "CON-SBX-001": true,
+    "CON-SBX-002": true,
+    "CON-SBX-003": true,
+    "CON-SBX-004": true,
+    "CON-SBX-005": true
+  },
+  "total_badge": "100/100 PASS (CLINICAL-SAFETY-OFFICER-SUPERPERSONA)",
+  "passed": true
+}

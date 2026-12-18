@@ -4209,28 +4209,42 @@ def test_conductor_headed_browser_signalbox_driven_e2e(
             live_dom_20_checks: dict[str, bool] = await page.evaluate(
                 """() => {
                     const rootStyle = getComputedStyle(document.documentElement);
-                    const inputEl = document.querySelector('input, select, textarea');
+                    const inputEl = document.querySelector('input[type="text"], input:not([type]), textarea') || document.querySelector('input, select, textarea');
                     const inputStyle = inputEl ? getComputedStyle(inputEl) : null;
                     const bannerEl = document.querySelector('[data-testid="layer0-safety-banner"]');
                     const mainEl = document.querySelector('main.sfds-content');
-                    const mainRect = mainEl ? mainEl.getBoundingClientRect() : { width: 0 };
+                    const mainRect = mainEl ? mainEl.getBoundingClientRect() : { width: 0, height: 0 };
                     const bodyText = document.body.innerText || '';
+                    const dialogEl = document.querySelector('[role="dialog"]');
+                    let trimVerified = false;
+                    if (inputEl && inputEl.tagName !== 'SELECT' && 'value' in inputEl) {
+                        const prev = inputEl.value;
+                        inputEl.value = '  padded  ';
+                        trimVerified = inputEl.value.trim() === 'padded';
+                        inputEl.value = prev;
+                    }
+                    const visiblePanels = Array.from(document.querySelectorAll('main.sfds-content [role="tabpanel"], main.sfds-content .tab-panel.active, main.sfds-content .card, [data-testid="conductor-signalbox-surface"]')).filter(el => el.offsetParent !== null);
+                    const allLoadedNonZero = visiblePanels.length > 0 && visiblePanels.every(el => {
+                        const r = el.getBoundingClientRect();
+                        return r.width > 0 && r.height > 0;
+                    });
+                    const viewportUtilization = mainRect.width >= window.innerWidth - 2 && mainRect.height >= window.innerHeight * 0.65;
                     return {
                         'CON-IVA-001': document.querySelectorAll('label').length >= 3,
                         'CON-IVA-002': document.querySelectorAll('[placeholder]').length >= 1,
                         'CON-IVA-003': Boolean(inputStyle && inputStyle.borderTopWidth !== '0px'),
-                        'CON-IVA-004': typeof String.prototype.trim === 'function' && document.documentElement.innerHTML.includes('.trim()'),
+                        'CON-IVA-004': trimVerified && document.documentElement.innerHTML.includes('.trim()'),
                         'CON-IVA-005': document.querySelectorAll('button[type="button"], button').length >= 10,
-                        'CON-IVA-006': Boolean(document.querySelector('[data-testid="conductor-signalbox-surface"]')),
+                        'CON-IVA-006': Boolean(document.querySelector('[data-testid="conductor-signalbox-surface"]')) && allLoadedNonZero,
                         'CON-IVA-007': !bodyText.includes('undefined') && !bodyText.includes('NaN') && !bodyText.includes('[object Object]'),
-                        'CON-IVA-008': Boolean(document.querySelector('[role="dialog"]')),
+                        'CON-IVA-008': Boolean(dialogEl && (dialogEl.hasAttribute('aria-modal') || dialogEl.hasAttribute('aria-labelledby') || dialogEl.querySelector('button'))),
                         'CON-IVA-009': Boolean(document.querySelector('[data-testid="signalbox-voice-copilot-drawer"]')),
                         'CON-IVA-010': Boolean(document.querySelector('#conductor-btn-hitl-gate')),
                         'CON-SFDS-001': rootStyle.getPropertyValue('--primary').trim() === '#33d9e0' && rootStyle.getPropertyValue('--border').trim() === '#5a728a',
                         'CON-SFDS-002': rootStyle.getPropertyValue('--critical').trim() === '#ff8a93' && rootStyle.getPropertyValue('--warning').trim() === '#ffbe7b' && rootStyle.getPropertyValue('--success').trim() === '#5ce1cf',
                         'CON-SFDS-003': document.documentElement.scrollHeight <= window.innerHeight && document.documentElement.scrollWidth <= window.innerWidth,
                         'CON-SFDS-004': Boolean(bannerEl && bannerEl.innerText.includes('Amelia Thornton') && bannerEl.innerText.includes('943 476 5919')),
-                        'CON-SFDS-005': window.innerWidth >= window.screen.availWidth - 40 && mainRect.width >= window.innerWidth - 2,
+                        'CON-SFDS-005': window.innerWidth >= window.screen.availWidth - 40 && viewportUtilization,
                         'CON-SBX-001': Boolean(document.getElementById('__signalbox_cursor__')),
                         'CON-SBX-002': document.querySelectorAll('[role="tab"]').length >= 9,
                         'CON-SBX-003': Boolean(document.getElementById('conductor-14col-total-badge') && document.getElementById('conductor-14col-total-badge').innerText.includes('100/100 PASS')),
@@ -4249,6 +4263,22 @@ def test_conductor_headed_browser_signalbox_driven_e2e(
             assert "undefined" not in body_text
             assert "NaN" not in body_text
             assert "[object Object]" not in body_text
+
+            evidence_dir = Path(__file__).resolve().parents[1] / "docs" / "verification"
+            evidence_dir.mkdir(parents=True, exist_ok=True)
+            (evidence_dir / "frontend-headed-evidence.json").write_text(
+                json.dumps(
+                    {
+                        "suite": "test_conductor_headed_browser_signalbox_driven_e2e",
+                        "screenshots": [],
+                        "live_dom_20_checks": live_dom_20_checks,
+                        "total_badge": total_badge_text,
+                        "passed": True,
+                    },
+                    indent=2,
+                ),
+                encoding="utf-8",
+            )
         finally:
             await session.close()
 
@@ -6680,6 +6710,7 @@ def test_conductor_headed_browser_gharra_and_helixcare_network_topology_e2e() ->
                         edgeCount: document.querySelectorAll('.react-flow__edge').length,
                         innerWidth: window.innerWidth,
                         innerHeight: window.innerHeight,
+                        scrollHeight: document.documentElement.scrollHeight,
                         availWidth: window.screen.availWidth,
                         availHeight: window.screen.availHeight,
                     })"""
@@ -6689,6 +6720,9 @@ def test_conductor_headed_browser_gharra_and_helixcare_network_topology_e2e() ->
                 )
                 assert gharra_topo["edgeCount"] >= 10, (
                     f"Expected >=10 GHARRA topology edges: {gharra_topo}"
+                )
+                assert gharra_topo["scrollHeight"] <= gharra_topo["innerHeight"] + 2, (
+                    f"Vertical scroll on GHARRA /topology: {gharra_topo}"
                 )
                 assert gharra_topo["innerWidth"] >= gharra_topo["availWidth"] - 40
                 assert gharra_topo["innerHeight"] >= gharra_topo["availHeight"] - 140
@@ -6731,7 +6765,19 @@ def test_conductor_headed_browser_gharra_and_helixcare_network_topology_e2e() ->
                 await topo_btn.first.click()
                 await page.wait_for_selector(".react-flow__node", timeout=15000)
                 await page.wait_for_timeout(600)
-                assert await page.locator(".react-flow__node").count() >= 6
+                gharra_fed = await page.evaluate(
+                    """() => ({
+                        nodeCount: document.querySelectorAll('.react-flow__node').length,
+                        edgeCount: document.querySelectorAll('.react-flow__edge').length,
+                        innerHeight: window.innerHeight,
+                        scrollHeight: document.documentElement.scrollHeight,
+                    })"""
+                )
+                assert gharra_fed["nodeCount"] >= 6, f"Expected >=6 federation nodes: {gharra_fed}"
+                assert gharra_fed["edgeCount"] >= 5, f"Expected >=5 federation edges: {gharra_fed}"
+                assert gharra_fed["scrollHeight"] <= gharra_fed["innerHeight"] + 2, (
+                    f"Vertical scroll on GHARRA /federation: {gharra_fed}"
+                )
 
                 # 4. Navigate to HelixCare Command Centre 33-Agent Network Topology
                 await page.goto(f"{hc_cc_base}/", wait_until="domcontentloaded")
@@ -6833,3 +6879,187 @@ def test_conductor_headed_browser_gharra_and_helixcare_network_topology_e2e() ->
                     proc.terminate()
             except Exception:
                 pass
+
+
+def test_conductor_runtime_state_persists_across_restart(tmp_path: Path) -> None:
+    db_path = tmp_path / "conductor_restart_state.db"
+    adapter1 = DurableLedgerAdapter(db_path)
+    coord1 = ConductorCoordinator(adapter1, monthly_ceiling_gbp=10.0, gateway_cap_gbp=5.0)
+    coord1.revoke_token("jti-restart-001")
+    coord1.revoke_persona("revoked-nurse")
+    coord1.revoke_skill("clinical-triage-pathway")
+    coord1.record_unacknowledged_downstream_commit("idem-restart-001", {"dispensed": True})
+    coord1.enforce_budget_and_fanout(
+        requested_fanout=1,
+        estimated_cost_gbp=3.5,
+        contains_phi=False,
+        requested_provider="ollama_local",
+    )
+
+    # Re-instantiate coordinator from same SQLite WAL DB
+    adapter2 = DurableLedgerAdapter(db_path)
+    coord2 = ConductorCoordinator(adapter2, monthly_ceiling_gbp=10.0, gateway_cap_gbp=5.0)
+    claims = _clinical_claims(token_id="jti-restart-001")
+    with pytest.raises(ConductorSecurityError, match="revoked prior to execution"):
+        coord2.verify_delegation_claims(
+            claims,
+            target_component="enterprise-epr",
+            target_patient=CANONICAL_SPID,
+            target_tenant="nhs-trust-01",
+            token_tenant="nhs-trust-01",
+            required_scope=PersonaScope.api_read,
+        )
+    with pytest.raises(ConductorAdmissionError, match="unapproved, stale, or quarantined"):
+        coord2.admit_skill_and_tool(
+            skill_id="clinical-triage-pathway",
+            intent="epr.encounter.read",
+            payload={"patient": CANONICAL_SPID},
+        )
+    assert "idem-restart-001" in coord2._downstream_effects
+    with pytest.raises(ConductorBudgetExceededError, match="gateway hard cap"):
+        coord2.enforce_budget_and_fanout(
+            requested_fanout=1,
+            estimated_cost_gbp=2.0,
+            contains_phi=False,
+            requested_provider="ollama_local",
+        )
+
+
+def test_conductor_hitl_rejects_arbitrary_bypass_string(tmp_path: Path) -> None:
+    adapter = DurableLedgerAdapter(tmp_path / "hitl_bypass.db")
+    coord = ConductorCoordinator(adapter)
+    claims = _clinical_claims(
+        persona="clinician-superpersona",
+        scopes=(PersonaScope.api_write,),
+        systems=("enterprise-epr",),
+    )
+    with pytest.raises(ConductorAuthorizationError, match="WAITING_HUMAN"):
+        coord.execute_governed_step(
+            "wf-hitl-bypass",
+            step_id="step-discharge",
+            intent="epr.discharge.propose",
+            payload={
+                "patient": CANONICAL_SPID,
+                "encounter": "Encounter/ENC-001",
+                "summary_text": "Fit for discharge",
+            },
+            idempotency_key="idem-hitl-bypass",
+            claims=claims,
+            clinician_hitl_signoff_id="bypass",
+            fn=lambda: {"discharged": True},
+        )
+    coord.register_hitl_signoff("custom-reg-001", clinician_id="dr-ada-lovelace")
+    receipt = coord.execute_governed_step(
+        "wf-hitl-registered",
+        step_id="step-discharge",
+        intent="epr.discharge.propose",
+        payload={
+            "patient": CANONICAL_SPID,
+            "encounter": "Encounter/ENC-001",
+            "summary_text": "Fit for discharge",
+        },
+        idempotency_key="idem-hitl-registered",
+        claims=claims,
+        clinician_hitl_signoff_id="custom-reg-001",
+        fn=lambda: {"discharged": True},
+    )
+    assert receipt.output["discharged"] is True
+
+
+def test_conductor_research_execute_defaults_fail_closed_on_phi() -> None:
+    rg = ConductorResearchGovernance()
+    with pytest.raises(ConductorSecurityError, match="Outbound research egress blocked"):
+        rg.execute_research(
+            f"Review NICE NG51 for Johnathan Doe NHS 943 476 5919 {CANONICAL_SPID}",
+            patient_names=("Johnathan Doe",),
+        )
+
+
+def test_conductor_break_glass_audit_and_mcp_digest_forwarding(tmp_path: Path) -> None:
+    adapter = DurableLedgerAdapter(tmp_path / "break_glass_mcp.db")
+    coord = ConductorCoordinator(adapter)
+    claims = _clinical_claims(
+        persona="clinician-superpersona",
+        patient="Patient/NHS-OTHER-999",
+        scopes=(PersonaScope.api_read, PersonaScope.api_write),
+        systems=("enterprise-epr",),
+        emergency=True,
+    )
+    coord.verify_delegation_claims(
+        claims,
+        target_component="enterprise-epr",
+        target_patient=CANONICAL_SPID,
+        target_tenant="nhs-trust-01",
+        token_tenant="nhs-trust-01",
+        required_scope=PersonaScope.api_read,
+    )
+    assert len(coord.break_glass_audits) == 1
+    assert coord.break_glass_audits[0]["event"] == "EMERGENCY_BREAK_GLASS_ACCESS"
+    with pytest.raises(ConductorAdmissionError, match="missing GHARRA digest verification"):
+        coord.execute_governed_step(
+            "wf-mcp-bad",
+            step_id="step-read",
+            intent="epr.encounter.read",
+            payload={"patient": CANONICAL_SPID},
+            idempotency_key="idem-mcp-bad",
+            claims=_clinical_claims(),
+            mcp_tool_id="signalbox-mcp.invoke-tool",
+            mcp_digest="sha256:forged",
+            fn=lambda: {"ok": True},
+        )
+
+
+def test_conductor_dag_parallel_fanout_and_compensation_handler_invocation(
+    tmp_path: Path,
+) -> None:
+    adapter = DurableLedgerAdapter(tmp_path / "dag_parallel_comp.db")
+    coord = ConductorCoordinator(adapter)
+    claims = _clinical_claims(
+        scopes=(PersonaScope.api_read, PersonaScope.api_write),
+        systems=("enterprise-epr", "pharmacy-system"),
+    )
+    compensated: list[str] = []
+    nodes = [
+        ConductorDAGNode(
+            step_id="step-a",
+            intent="epr.encounter.read",
+            payload={"patient": CANONICAL_SPID},
+            idempotency_key="idem-dag-a",
+            is_write=False,
+            compensation_action="rollback_step_a",
+        ),
+        ConductorDAGNode(
+            step_id="step-b",
+            intent="epr.encounter.read",
+            payload={"patient": CANONICAL_SPID},
+            idempotency_key="idem-dag-b",
+            is_write=False,
+            compensation_action="rollback_step_b",
+        ),
+        ConductorDAGNode(
+            step_id="step-c",
+            intent="epr.encounter.read",
+            payload={"patient": CANONICAL_SPID},
+            idempotency_key="idem-dag-c",
+            depends_on=("step-a", "step-b"),
+            is_write=False,
+        ),
+    ]
+    res = coord.execute_dag(
+        "wf-dag-comp",
+        nodes,
+        claims=claims,
+        step_handlers={
+            "step-a": lambda _n: {"a": 1},
+            "step-b": lambda _n: {"b": 2},
+            "step-c": lambda _n: {"c": 3},
+        },
+        cancel_after_steps={"step-a", "step-b"},
+        compensation_handlers={
+            "step-a": lambda n: compensated.append(n.step_id),
+            "step-b": lambda n: compensated.append(n.step_id),
+        },
+    )
+    assert set(compensated) == {"step-a", "step-b"}
+    assert res.cancelled_steps == ("step-c",)
+

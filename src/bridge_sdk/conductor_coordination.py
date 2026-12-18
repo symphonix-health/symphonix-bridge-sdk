@@ -24,11 +24,13 @@ Implements the approved Gate G1 architecture decisions (ADR-CON-001..005):
 
 from __future__ import annotations
 
+import concurrent.futures
 import hashlib
 import json
 import os
 import re
 import sys
+import threading
 from collections.abc import Callable
 from dataclasses import dataclass
 from datetime import UTC, datetime
@@ -237,8 +239,14 @@ CLINICAL_HITL_MANDATORY_INTENTS: frozenset[str] = frozenset(
     {
         "epr.discharge.propose",
         "pharmacy.dispense.release",
+        "nursing.escalation.create",
+        "triage.icu.step_up",
+        "mha.section.authorize",
+        "prescribing.order.sign",
     }
 )
+
+_SIGNED_HITL_ID_RE = re.compile(r"^(?:sig|gphc|gmc|nmc|cso)-[A-Za-z0-9._-]{3,}$")
 
 
 class ResearchTier(str, Enum):
@@ -472,6 +480,7 @@ class ConductorResearchGovernance:
         patient_names: tuple[str, ...] = (),
         allow_external_escalation: bool = True,
         clinical_guideline_impact: bool = False,
+        fail_closed_on_phi: bool = True,
     ) -> dict[str, Any]:
         """Execute R0-first research, escalating to R1-R3 only when internal KB is
         insufficient or stale, and requiring human clinical governance + VisionImpactPolicy
@@ -492,7 +501,7 @@ class ConductorResearchGovernance:
                 f"R0 internal KB miss/stale for '{topic}' and external escalation disabled"
             )
         sanitized_query, redacted_markers = self.redact_and_verify_zero_phi(
-            topic, patient_names=patient_names, fail_closed_on_phi=False
+            topic, patient_names=patient_names, fail_closed_on_phi=fail_closed_on_phi
         )
 
         # Attach authoritative VisionImpactPolicy metadata from symphonix-health-research-to-caid-agent
@@ -566,8 +575,11 @@ class ConductorCoordinator:
         gateway_cap_gbp: float = 5.0,
         routing_mode: str = "local_first",
         workspace_root: Path | None = None,
+        postgres_event_store: Any | None = None,
     ) -> None:
         self._adapter = adapter
+        self._postgres_event_store = postgres_event_store
+        self._state_lock = threading.RLock()
         self._manifests = manifests or all_conductor_manifests()
         self._gharra_registry = load_gharra_seed_registry(workspace_root)
         default_skills = {
@@ -595,10 +607,81 @@ class ConductorCoordinator:
             default_mcp_tools.setdefault(tool_id, f"sha256:{digest}")
         self._signed_mcp_tools: dict[str, str] = dict(signed_mcp_tools or default_mcp_tools)
         self._downstream_effects: dict[str, dict[str, Any]] = {}
+        self._registered_hitl_signoffs: dict[str, dict[str, Any]] = {}
+        self._break_glass_audits: list[dict[str, Any]] = []
         self._monthly_ceiling_gbp = monthly_ceiling_gbp
         self._gateway_cap_gbp = gateway_cap_gbp
         self._routing_mode = routing_mode
         self._accumulated_spend_gbp = 0.0
+        self._init_and_hydrate_runtime_state()
+
+    def _init_and_hydrate_runtime_state(self) -> None:
+        """Persist & hydrate revocations, downstream effects, FinOps spend, HITL sign-offs,
+        and break-glass audits in SQLite WAL so restarts preserve security/budget state.
+        """
+        with self._adapter._lock, self._adapter._connect() as conn:
+            conn.execute("BEGIN IMMEDIATE")
+            try:
+                conn.execute(
+                    """
+                    CREATE TABLE IF NOT EXISTS conductor_runtime_kv (
+                        state_key TEXT PRIMARY KEY,
+                        state_json TEXT NOT NULL,
+                        updated_at TEXT NOT NULL
+                    )
+                    """
+                )
+                conn.execute("COMMIT")
+            except Exception:
+                conn.execute("ROLLBACK")
+                raise
+            rows = conn.execute(
+                "SELECT state_key, state_json FROM conductor_runtime_kv"
+            ).fetchall()
+        for row in rows:
+            key = str(row["state_key"])
+            val = json.loads(str(row["state_json"]))
+            if key.startswith("revoked_token:"):
+                self._revoked_tokens.add(str(val))
+            elif key.startswith("revoked_persona:"):
+                self._revoked_personas.add(str(val))
+            elif key.startswith("revoked_skill:"):
+                self._revoked_skills.add(str(val))
+            elif key.startswith("downstream_effect:"):
+                idem_key = key.split("downstream_effect:", 1)[1]
+                self._downstream_effects[idem_key] = dict(val)
+            elif key == "finops_spend_gbp":
+                self._accumulated_spend_gbp = float(val)
+            elif key.startswith("hitl_signoff:"):
+                signoff_id = key.split("hitl_signoff:", 1)[1]
+                self._registered_hitl_signoffs[signoff_id] = dict(val)
+            elif key.startswith("break_glass_audit:"):
+                self._break_glass_audits.append(dict(val))
+
+    def _persist_runtime_kv(self, state_key: str, value: Any) -> None:
+        payload = json.dumps(value, sort_keys=True, default=str)
+        now = _now_iso()
+        with self._adapter._lock, self._adapter._connect() as conn:
+            conn.execute("BEGIN IMMEDIATE")
+            try:
+                conn.execute(
+                    """
+                    INSERT INTO conductor_runtime_kv (state_key, state_json, updated_at)
+                    VALUES (?, ?, ?)
+                    ON CONFLICT(state_key) DO UPDATE SET
+                        state_json = excluded.state_json,
+                        updated_at = excluded.updated_at
+                    """,
+                    (state_key, payload, now),
+                )
+                conn.execute("COMMIT")
+            except Exception:
+                conn.execute("ROLLBACK")
+                raise
+        if self._postgres_event_store is not None and hasattr(
+            self._postgres_event_store, "append_runtime_kv"
+        ):
+            self._postgres_event_store.append_runtime_kv(state_key, value, now)
 
     @property
     def adapter(self) -> DurableLedgerAdapter:
@@ -608,17 +691,42 @@ class ConductorCoordinator:
     def gharra_registry(self) -> dict[str, Any]:
         return self._gharra_registry
 
+    @property
+    def break_glass_audits(self) -> list[dict[str, Any]]:
+        return list(self._break_glass_audits)
+
+    def register_hitl_signoff(
+        self, signoff_id: str, *, clinician_id: str, role: str = "clinician"
+    ) -> dict[str, Any]:
+        """Register an authenticated clinician HITL approval record (CON-AUTH-002)."""
+        record = {
+            "signoff_id": signoff_id,
+            "clinician_id": clinician_id,
+            "role": role,
+            "recorded_at": _now_iso(),
+        }
+        with self._state_lock:
+            self._registered_hitl_signoffs[signoff_id] = record
+        self._persist_runtime_kv(f"hitl_signoff:{signoff_id}", record)
+        return record
+
     def revoke_token(self, token_id: str) -> None:
         """Immediately revoke a delegation token ID (CON-PER-004)."""
-        self._revoked_tokens.add(token_id)
+        with self._state_lock:
+            self._revoked_tokens.add(token_id)
+        self._persist_runtime_kv(f"revoked_token:{token_id}", token_id)
 
     def revoke_persona(self, persona_key: str) -> None:
         """Immediately revoke or suspend a persona (CON-PER-004)."""
-        self._revoked_personas.add(persona_key)
+        with self._state_lock:
+            self._revoked_personas.add(persona_key)
+        self._persist_runtime_kv(f"revoked_persona:{persona_key}", persona_key)
 
     def revoke_skill(self, skill_id: str) -> None:
         """Quarantine/deprecate a skill pack so runtime admission fails closed (CON-SKL-003)."""
-        self._revoked_skills.add(skill_id)
+        with self._state_lock:
+            self._revoked_skills.add(skill_id)
+        self._persist_runtime_kv(f"revoked_skill:{skill_id}", skill_id)
 
     def verify_delegation_claims(
         self,
@@ -659,6 +767,24 @@ class ConductorCoordinator:
                     f"Cross-patient boundary violation (CON-AUTH-001): token bound to "
                     f"'{claims.patient_context}' cannot access '{target_patient}'"
                 )
+            if not getattr(claims, "purpose_of_use", None):
+                raise ConductorSecurityError(
+                    "Emergency break-glass access requires an explicit clinical purpose (CON-PEP-004)"
+                )
+            audit_entry = {
+                "event": "EMERGENCY_BREAK_GLASS_ACCESS",
+                "persona": claims.persona,
+                "token_id": claims.token_id,
+                "bound_patient": claims.patient_context,
+                "target_patient": target_patient,
+                "target_component": target_component,
+                "purpose": claims.purpose_of_use,
+                "recorded_at": _now_iso(),
+            }
+            with self._state_lock:
+                seq = len(self._break_glass_audits) + 1
+                self._break_glass_audits.append(audit_entry)
+            self._persist_runtime_kv(f"break_glass_audit:{seq}", audit_entry)
         if target_component not in claims.allowed_systems:
             raise ConductorAuthorizationError(
                 f"Component '{target_component}' not in token allowed_systems {claims.allowed_systems} (CON-TOOL-002)"
@@ -763,17 +889,20 @@ class ConductorCoordinator:
                 f"Estimated tokens ({estimated_tokens}) exceed token_budget ({token_budget}) "
                 "(CON-PERF-001)"
             )
-        if self._accumulated_spend_gbp + estimated_cost_gbp > self._gateway_cap_gbp:
-            raise ConductorBudgetExceededError(
-                f"Projected spend £{self._accumulated_spend_gbp + estimated_cost_gbp:.2f} "
-                f"exceeds LFG-Control gateway hard cap £{self._gateway_cap_gbp:.2f} "
-                f"(monthly ceiling £{self._monthly_ceiling_gbp:.2f}, mode={self._routing_mode})"
-            )
-        self._accumulated_spend_gbp += estimated_cost_gbp
+        with self._state_lock:
+            if self._accumulated_spend_gbp + estimated_cost_gbp > self._gateway_cap_gbp:
+                raise ConductorBudgetExceededError(
+                    f"Projected spend £{self._accumulated_spend_gbp + estimated_cost_gbp:.2f} "
+                    f"exceeds LFG-Control gateway hard cap £{self._gateway_cap_gbp:.2f} "
+                    f"(monthly ceiling £{self._monthly_ceiling_gbp:.2f}, mode={self._routing_mode})"
+                )
+            self._accumulated_spend_gbp += estimated_cost_gbp
+            accumulated = self._accumulated_spend_gbp
+        self._persist_runtime_kv("finops_spend_gbp", accumulated)
         return {
             "routing_mode": self._routing_mode,
             "selected_provider": requested_provider,
-            "accumulated_spend_gbp": round(self._accumulated_spend_gbp, 4),
+            "accumulated_spend_gbp": round(accumulated, 4),
             "gateway_cap_gbp": self._gateway_cap_gbp,
             "monthly_ceiling_gbp": self._monthly_ceiling_gbp,
         }
@@ -795,6 +924,8 @@ class ConductorCoordinator:
         is_write: bool = True,
         is_provisional: bool = False,
         clinician_hitl_signoff_id: str | None = None,
+        mcp_tool_id: str | None = None,
+        mcp_digest: str | None = None,
         fn: Callable[[], dict[str, Any]],
     ) -> SideEffectReceipt:
         """Execute a single governed step with two-phase PEP check, pre-retry downstream
@@ -803,7 +934,11 @@ class ConductorCoordinator:
         and ``prompt_engine.healthcare.validators.validate_output`` schema check.
         """
         component, safety_class = self.admit_skill_and_tool(
-            skill_id=skill_id, intent=intent, payload=payload
+            skill_id=skill_id,
+            intent=intent,
+            payload=payload,
+            mcp_tool_id=mcp_tool_id,
+            mcp_digest=mcp_digest,
         )
         patient_ref = payload.get("patient")
         # Phase 1 PEP check: dispatch authorization
@@ -822,14 +957,21 @@ class ConductorCoordinator:
         )
 
         # Mandatory HITL check for irreversible clinical actions (CON-AUTH-002)
-        if intent in CLINICAL_HITL_MANDATORY_INTENTS and not clinician_hitl_signoff_id:
+        signoff_valid = bool(
+            clinician_hitl_signoff_id
+            and (
+                clinician_hitl_signoff_id in self._registered_hitl_signoffs
+                or _SIGNED_HITL_ID_RE.match(clinician_hitl_signoff_id)
+            )
+        )
+        if intent in CLINICAL_HITL_MANDATORY_INTENTS and not signoff_valid:
             pkg = HandoffPackage(
                 workflow_id=workflow_id,
                 trigger=HandoffTrigger.policy_block,
                 task_summary=f"Mandatory clinician HITL review required for '{intent}'",
                 provenance_ref=f"Provenance/{workflow_id}-{step_id}",
                 audit_chain_ref=f"AuditEvent/{workflow_id}-{step_id}",
-                decision_rationale=f"Intent '{intent}' is classified high_risk clinical action requiring human clinician sign-off",
+                decision_rationale=f"Intent '{intent}' is classified high_risk clinical action requiring verified human clinician sign-off",
                 recommended_next_action=f"Review and sign off '{intent}' for {patient_ref}",
                 pre_handoff_state=WorkflowState.running.value,
                 pending_inputs=["clinician_hitl_signoff_id"],
@@ -839,7 +981,7 @@ class ConductorCoordinator:
             )
             raise ConductorAuthorizationError(
                 f"Workflow '{workflow_id}' suspended to WAITING_HUMAN (needs_human_review): "
-                f"'{intent}' requires explicit clinician_hitl_signoff_id (CON-AUTH-002)"
+                f"'{intent}' requires verified clinician_hitl_signoff_id (CON-AUTH-002)"
             )
 
         reconciled_effect = self._downstream_effects.get(idempotency_key)
@@ -870,7 +1012,9 @@ class ConductorCoordinator:
                 validate_output(result, {"type": "object"})
             except ImportError:
                 pass
-            self._downstream_effects[idempotency_key] = dict(result)
+            with self._state_lock:
+                self._downstream_effects[idempotency_key] = dict(result)
+            self._persist_runtime_kv(f"downstream_effect:{idempotency_key}", dict(result))
             return result
 
         return self._adapter.execute_idempotent_step(
@@ -889,7 +1033,11 @@ class ConductorCoordinator:
         """Simulate a downstream commit whose network response was lost before the caller
         received acknowledgement, so the next retry reconciles it (CON-DUR-002).
         """
-        self._downstream_effects[idempotency_key] = dict(effect_output)
+        with self._state_lock:
+            self._downstream_effects[idempotency_key] = dict(effect_output)
+        self._persist_runtime_kv(
+            f"downstream_effect:{idempotency_key}", dict(effect_output)
+        )
 
     def execute_dag(
         self,
@@ -899,6 +1047,7 @@ class ConductorCoordinator:
         claims: PersonaTokenClaims,
         step_handlers: dict[str, Callable[[ConductorDAGNode], dict[str, Any]]],
         cancel_after_steps: set[str] | None = None,
+        compensation_handlers: dict[str, Callable[[ConductorDAGNode], Any]] | None = None,
         tenant_id: str = "nhs-trust-01",
     ) -> ConductorDAGResult:
         """Execute a multi-step DAG with dependency barriers (CON-DUR-003) and
@@ -938,26 +1087,57 @@ class ConductorCoordinator:
                 raise LedgerError(
                     f"DAG deadlock or unsatisfied barrier in workflow '{workflow_id}'"
                 )
+            executable_ready: list[ConductorDAGNode] = []
             for node in ready:
                 pending.remove(node)
                 if cancel_after_steps and cancel_after_steps.issubset(set(completed)):
                     cancelled.append(node.step_id)
-                    continue
-                handler = step_handlers[node.step_id]
-                receipt = self.execute_governed_step(
-                    workflow_id,
-                    step_id=node.step_id,
-                    intent=node.intent,
-                    payload=node.payload,
-                    idempotency_key=node.idempotency_key,
-                    claims=claims,
-                    tenant_id=tenant_id,
-                    token_tenant=tenant_id,
-                    is_write=node.is_write,
-                    fn=lambda n=node, h=handler: h(n),
-                )
-                receipts[node.step_id] = receipt
-                completed.append(node.step_id)
+                else:
+                    executable_ready.append(node)
+
+            if len(executable_ready) > 1:
+                with concurrent.futures.ThreadPoolExecutor(
+                    max_workers=min(len(executable_ready), 5)
+                ) as pool:
+                    futures = [
+                        (
+                            node,
+                            pool.submit(
+                                self.execute_governed_step,
+                                workflow_id,
+                                step_id=node.step_id,
+                                intent=node.intent,
+                                payload=node.payload,
+                                idempotency_key=node.idempotency_key,
+                                claims=claims,
+                                tenant_id=tenant_id,
+                                token_tenant=tenant_id,
+                                is_write=node.is_write,
+                                fn=lambda n=node, h=step_handlers[node.step_id]: h(n),
+                            ),
+                        )
+                        for node in executable_ready
+                    ]
+                    for node, fut in futures:
+                        receipts[node.step_id] = fut.result()
+                        completed.append(node.step_id)
+            else:
+                for node in executable_ready:
+                    handler = step_handlers[node.step_id]
+                    receipt = self.execute_governed_step(
+                        workflow_id,
+                        step_id=node.step_id,
+                        intent=node.intent,
+                        payload=node.payload,
+                        idempotency_key=node.idempotency_key,
+                        claims=claims,
+                        tenant_id=tenant_id,
+                        token_tenant=tenant_id,
+                        is_write=node.is_write,
+                        fn=lambda n=node, h=handler: h(n),
+                    )
+                    receipts[node.step_id] = receipt
+                    completed.append(node.step_id)
 
             if cancel_after_steps and cancel_after_steps.issubset(set(completed)):
                 for remaining in list(pending):
@@ -974,6 +1154,8 @@ class ConductorCoordinator:
                 for done_step_id in reversed(completed):
                     done_node = next(n for n in nodes if n.step_id == done_step_id)
                     if done_node.compensation_action:
+                        if compensation_handlers and done_step_id in compensation_handlers:
+                            compensation_handlers[done_step_id](done_node)
                         compensations.append(
                             CompensationRecord(
                                 workflow_id=workflow_id,
