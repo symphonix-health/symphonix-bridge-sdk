@@ -246,8 +246,6 @@ CLINICAL_HITL_MANDATORY_INTENTS: frozenset[str] = frozenset(
     }
 )
 
-_SIGNED_HITL_ID_RE = re.compile(r"^(?:sig|gphc|gmc|nmc|cso)-[A-Za-z0-9._-]{3,}$")
-
 
 class ResearchTier(str, Enum):
     """Tiered research hierarchy R0-R5 (WP07 / Section 8)."""
@@ -959,10 +957,7 @@ class ConductorCoordinator:
         # Mandatory HITL check for irreversible clinical actions (CON-AUTH-002)
         signoff_valid = bool(
             clinician_hitl_signoff_id
-            and (
-                clinician_hitl_signoff_id in self._registered_hitl_signoffs
-                or _SIGNED_HITL_ID_RE.match(clinician_hitl_signoff_id)
-            )
+            and clinician_hitl_signoff_id in self._registered_hitl_signoffs
         )
         if intent in CLINICAL_HITL_MANDATORY_INTENTS and not signoff_valid:
             pkg = HandoffPackage(
@@ -1096,31 +1091,48 @@ class ConductorCoordinator:
                     executable_ready.append(node)
 
             if len(executable_ready) > 1:
-                with concurrent.futures.ThreadPoolExecutor(
-                    max_workers=min(len(executable_ready), 5)
-                ) as pool:
-                    futures = [
-                        (
-                            node,
-                            pool.submit(
-                                self.execute_governed_step,
-                                workflow_id,
-                                step_id=node.step_id,
-                                intent=node.intent,
-                                payload=node.payload,
-                                idempotency_key=node.idempotency_key,
-                                claims=claims,
-                                tenant_id=tenant_id,
-                                token_tenant=tenant_id,
-                                is_write=node.is_write,
-                                fn=lambda n=node, h=step_handlers[node.step_id]: h(n),
-                            ),
-                        )
-                        for node in executable_ready
-                    ]
-                    for node, fut in futures:
-                        receipts[node.step_id] = fut.result()
-                        completed.append(node.step_id)
+                try:
+                    with concurrent.futures.ThreadPoolExecutor(
+                        max_workers=min(len(executable_ready), 5)
+                    ) as pool:
+                        futures = [
+                            (
+                                node,
+                                pool.submit(
+                                    self.execute_governed_step,
+                                    workflow_id,
+                                    step_id=node.step_id,
+                                    intent=node.intent,
+                                    payload=node.payload,
+                                    idempotency_key=node.idempotency_key,
+                                    claims=claims,
+                                    tenant_id=tenant_id,
+                                    token_tenant=tenant_id,
+                                    is_write=node.is_write,
+                                    fn=lambda n=node, h=step_handlers[node.step_id]: h(n),
+                                ),
+                            )
+                            for node in executable_ready
+                        ]
+                        for node, fut in futures:
+                            receipts[node.step_id] = fut.result()
+                            completed.append(node.step_id)
+                except Exception:
+                    for done_step_id in reversed(completed):
+                        done_node = next(n for n in nodes if n.step_id == done_step_id)
+                        if done_node.compensation_action:
+                            if compensation_handlers and done_step_id in compensation_handlers:
+                                compensation_handlers[done_step_id](done_node)
+                            compensations.append(
+                                CompensationRecord(
+                                    workflow_id=workflow_id,
+                                    step_id=done_step_id,
+                                    compensation_action=done_node.compensation_action,
+                                    reason="parallel_branch_failed",
+                                    recorded_at=_now_iso(),
+                                )
+                            )
+                    raise
             else:
                 for node in executable_ready:
                     handler = step_handlers[node.step_id]
@@ -1231,7 +1243,7 @@ class ConductorCoordinator:
             return None
         except ManifestError as exc:
             for skill in affected_skills:
-                self._revoked_skills.add(skill)
+                self.revoke_skill(skill)
             return ReassessmentTrigger(
                 trigger_id=f"drift-{component}-{intent}",
                 source_type="contract_drift",

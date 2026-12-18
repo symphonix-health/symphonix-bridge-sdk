@@ -1808,6 +1808,9 @@ def test_CON_AUTH_002_high_risk_clinical_action_suspends_for_human_signoff(
         operator_subject=claims.persona,
     )
     assert resumed_state == WorkflowState.running.value
+    coordinator.register_hitl_signoff(
+        "sig-dr-jane-smith-002", clinician_id="dr-jane-smith", role="consultant"
+    )
     receipt = coordinator.execute_governed_step(
         "wf-auth-002",
         step_id="step-discharge",
@@ -2022,6 +2025,9 @@ def test_CON_SIB_003_discharge_planning_across_epr_pharmacy_scheduling_and_commu
             output_mapping={"care_visit": "Appointment/comm-nurse-1"},
         ),
     )
+    coordinator.register_hitl_signoff(
+        "sig-consultant-003", clinician_id="dr-consultant-003", role="consultant"
+    )
     r_dis = coordinator.execute_governed_step(
         "wf-sib-003",
         step_id="epr-discharge",
@@ -2069,6 +2075,9 @@ def test_CON_SIB_004_medication_safety_and_pharmacy_verification_loop(
                 output_mapping={"medication_dispense": "MedicationDispense/disp-1"},
             ),
         )
+    coordinator.register_hitl_signoff(
+        "gphc-2084910", clinician_id="pharm-gphc-2084910", role="pharmacist"
+    )
     receipt = coordinator.execute_governed_step(
         "wf-sib-004-signed",
         step_id="dispense-release",
@@ -3505,6 +3514,9 @@ def _dispatch_14col_row_by_scenario_id(
             )
             assert res_live["handoff_status"] == "PENDING_CSO_CLINICAL_GOVERNANCE"
         else:
+            coordinator.register_hitl_signoff(
+                "sig-clinician-live-001", clinician_id="dr-live-001", role="clinician"
+            )
             r_live = coordinator.execute_governed_step(
                 workflow_id=f"wf-14col-{con_id.lower()}",
                 step_id="step-live",
@@ -6945,7 +6957,7 @@ def test_conductor_hitl_rejects_arbitrary_bypass_string(tmp_path: Path) -> None:
             },
             idempotency_key="idem-hitl-bypass",
             claims=claims,
-            clinician_hitl_signoff_id="bypass",
+            clinician_hitl_signoff_id="sig-bypass-001",
             fn=lambda: {"discharged": True},
         )
     coord.register_hitl_signoff("custom-reg-001", clinician_id="dr-ada-lovelace")
