@@ -1518,7 +1518,6 @@
         "DS-001-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-001-AC01",
         "DS-001-AC02",
         "DS-001-AC03"
       ]
@@ -1533,7 +1532,6 @@
         "DS-002-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-002-AC01",
         "DS-002-AC02",
         "DS-002-AC03"
       ]
@@ -1548,7 +1546,6 @@
         "DS-003-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-003-AC01",
         "DS-003-AC02",
         "DS-003-AC03"
       ]
@@ -1563,7 +1560,6 @@
         "DS-101-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-101-AC01",
         "DS-101-AC02",
         "DS-101-AC03"
       ]
@@ -1578,7 +1574,6 @@
         "DS-102-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-102-AC01",
         "DS-102-AC02",
         "DS-102-AC03"
       ]
@@ -1593,7 +1588,6 @@
         "DS-103-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-103-AC01",
         "DS-103-AC02",
         "DS-103-AC03"
       ]
@@ -1608,7 +1602,6 @@
         "DS-104-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-104-AC01",
         "DS-104-AC02",
         "DS-104-AC03"
       ]
@@ -1623,7 +1616,6 @@
         "DS-105-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-105-AC01",
         "DS-105-AC02",
         "DS-105-AC03"
       ]
@@ -1638,7 +1630,6 @@
         "DS-106-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-106-AC01",
         "DS-106-AC02",
         "DS-106-AC03"
       ]
@@ -1653,7 +1644,6 @@
         "DS-107-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-107-AC01",
         "DS-107-AC02",
         "DS-107-AC03"
       ]
@@ -1668,7 +1658,6 @@
         "DS-108-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-108-AC01",
         "DS-108-AC02",
         "DS-108-AC03"
       ]
@@ -1683,7 +1672,6 @@
         "DS-109-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-109-AC01",
         "DS-109-AC02",
         "DS-109-AC03"
       ]
@@ -1698,7 +1686,6 @@
         "DS-110-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-110-AC01",
         "DS-110-AC02",
         "DS-110-AC03"
       ]
@@ -1713,7 +1700,6 @@
         "DS-111-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-111-AC01",
         "DS-111-AC02",
         "DS-111-AC03"
       ]
@@ -1728,7 +1714,6 @@
         "DS-112-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-112-AC01",
         "DS-112-AC02",
         "DS-112-AC03"
       ]
@@ -1743,7 +1728,6 @@
         "DS-113-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-113-AC01",
         "DS-113-AC02",
         "DS-113-AC03"
       ]
@@ -1758,7 +1742,6 @@
         "DS-114-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-114-AC01",
         "DS-114-AC02",
         "DS-114-AC03"
       ]
@@ -1773,7 +1756,6 @@
         "DS-115-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-115-AC01",
         "DS-115-AC02",
         "DS-115-AC03"
       ]
@@ -1788,7 +1770,6 @@
         "DS-116-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-116-AC01",
         "DS-116-AC02",
         "DS-116-AC03"
       ]
@@ -1803,7 +1784,6 @@
         "DS-117-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-117-AC01",
         "DS-117-AC02",
         "DS-117-AC03"
       ]
@@ -1818,7 +1798,6 @@
         "DS-118-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-118-AC01",
         "DS-118-AC02",
         "DS-118-AC03"
       ]
@@ -1833,7 +1812,6 @@
         "DS-119-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-119-AC01",
         "DS-119-AC02",
         "DS-119-AC03"
       ]
@@ -1848,7 +1826,6 @@
         "DS-120-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-120-AC01",
         "DS-120-AC02",
         "DS-120-AC03"
       ]
@@ -1863,7 +1840,6 @@
         "DS-121-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-121-AC01",
         "DS-121-AC02",
         "DS-121-AC03"
       ]
@@ -1878,7 +1854,6 @@
         "DS-122-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-122-AC01",
         "DS-122-AC02",
         "DS-122-AC03"
       ]
@@ -1893,7 +1868,6 @@
         "DS-123-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-123-AC01",
         "DS-123-AC02",
         "DS-123-AC03"
       ]
@@ -1908,7 +1882,6 @@
         "DS-124-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-124-AC01",
         "DS-124-AC02",
         "DS-124-AC03"
       ]
@@ -1923,7 +1896,6 @@
         "DS-125-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-125-AC01",
         "DS-125-AC02",
         "DS-125-AC03"
       ]
@@ -1938,7 +1910,6 @@
         "DS-126-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-126-AC01",
         "DS-126-AC02",
         "DS-126-AC03"
       ]
@@ -1953,7 +1924,6 @@
         "DS-127-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-127-AC01",
         "DS-127-AC02",
         "DS-127-AC03"
       ]
@@ -1968,7 +1938,6 @@
         "DS-128-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-128-AC01",
         "DS-128-AC02",
         "DS-128-AC03"
       ]
@@ -1983,7 +1952,6 @@
         "DS-129-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-129-AC01",
         "DS-129-AC02",
         "DS-129-AC03"
       ]
@@ -1998,7 +1966,6 @@
         "DS-130-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-130-AC01",
         "DS-130-AC02",
         "DS-130-AC03"
       ]
@@ -2013,7 +1980,6 @@
         "DS-131-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-131-AC01",
         "DS-131-AC02",
         "DS-131-AC03"
       ]
@@ -2028,7 +1994,6 @@
         "DS-132-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-132-AC01",
         "DS-132-AC02",
         "DS-132-AC03"
       ]
@@ -2043,7 +2008,6 @@
         "DS-133-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-133-AC01",
         "DS-133-AC02",
         "DS-133-AC03"
       ]
@@ -2058,7 +2022,6 @@
         "DS-134-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-134-AC01",
         "DS-134-AC02",
         "DS-134-AC03"
       ]
@@ -2073,7 +2036,6 @@
         "DS-135-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-135-AC01",
         "DS-135-AC02",
         "DS-135-AC03"
       ]
@@ -2088,7 +2050,6 @@
         "DS-136-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-136-AC01",
         "DS-136-AC02",
         "DS-136-AC03"
       ]
@@ -2103,7 +2064,6 @@
         "DS-137-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-137-AC01",
         "DS-137-AC02",
         "DS-137-AC03"
       ]
@@ -2118,7 +2078,6 @@
         "DS-138-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-138-AC01",
         "DS-138-AC02",
         "DS-138-AC03"
       ]
@@ -2133,7 +2092,6 @@
         "DS-139-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-139-AC01",
         "DS-139-AC02",
         "DS-139-AC03"
       ]
@@ -2148,7 +2106,6 @@
         "DS-140-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-140-AC01",
         "DS-140-AC02",
         "DS-140-AC03"
       ]
@@ -2163,7 +2120,6 @@
         "DS-141-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-141-AC01",
         "DS-141-AC02",
         "DS-141-AC03"
       ]
@@ -2178,7 +2134,6 @@
         "DS-142-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-142-AC01",
         "DS-142-AC02",
         "DS-142-AC03"
       ]
@@ -2193,7 +2148,6 @@
         "DS-143-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-143-AC01",
         "DS-143-AC02",
         "DS-143-AC03"
       ]
@@ -2208,7 +2162,6 @@
         "DS-144-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-144-AC01",
         "DS-144-AC02",
         "DS-144-AC03"
       ]
@@ -2223,7 +2176,6 @@
         "DS-145-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-145-AC01",
         "DS-145-AC02",
         "DS-145-AC03"
       ]
@@ -2238,7 +2190,6 @@
         "DS-146-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-146-AC01",
         "DS-146-AC02",
         "DS-146-AC03"
       ]
@@ -2253,7 +2204,6 @@
         "DS-147-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-147-AC01",
         "DS-147-AC02",
         "DS-147-AC03"
       ]
@@ -2268,7 +2218,6 @@
         "DS-148-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-148-AC01",
         "DS-148-AC02",
         "DS-148-AC03"
       ]
@@ -2283,7 +2232,6 @@
         "DS-149-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-149-AC01",
         "DS-149-AC02",
         "DS-149-AC03"
       ]
@@ -2298,7 +2246,6 @@
         "DS-150-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-150-AC01",
         "DS-150-AC02",
         "DS-150-AC03"
       ]
@@ -2313,7 +2260,6 @@
         "DS-151-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-151-AC01",
         "DS-151-AC02",
         "DS-151-AC03"
       ]
@@ -2328,7 +2274,6 @@
         "DS-152-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-152-AC01",
         "DS-152-AC02",
         "DS-152-AC03"
       ]
@@ -2343,7 +2288,6 @@
         "DS-153-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-153-AC01",
         "DS-153-AC02",
         "DS-153-AC03"
       ]
@@ -2358,7 +2302,6 @@
         "DS-154-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-154-AC01",
         "DS-154-AC02",
         "DS-154-AC03"
       ]
@@ -2373,7 +2316,6 @@
         "DS-155-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-155-AC01",
         "DS-155-AC02",
         "DS-155-AC03"
       ]
@@ -2388,7 +2330,6 @@
         "DS-156-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-156-AC01",
         "DS-156-AC02",
         "DS-156-AC03"
       ]
@@ -2403,7 +2344,6 @@
         "DS-157-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-157-AC01",
         "DS-157-AC02",
         "DS-157-AC03"
       ]
@@ -2418,7 +2358,6 @@
         "DS-158-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-158-AC01",
         "DS-158-AC02",
         "DS-158-AC03"
       ]
@@ -2433,7 +2372,6 @@
         "DS-159-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-159-AC01",
         "DS-159-AC02",
         "DS-159-AC03"
       ]
@@ -2448,7 +2386,6 @@
         "DS-160-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-160-AC01",
         "DS-160-AC02",
         "DS-160-AC03"
       ]
@@ -2463,7 +2400,6 @@
         "DS-161-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-161-AC01",
         "DS-161-AC02",
         "DS-161-AC03"
       ]
@@ -2478,7 +2414,6 @@
         "DS-162-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-162-AC01",
         "DS-162-AC02",
         "DS-162-AC03"
       ]
@@ -2493,7 +2428,6 @@
         "DS-163-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-163-AC01",
         "DS-163-AC02",
         "DS-163-AC03"
       ]
@@ -2508,7 +2442,6 @@
         "DS-164-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-164-AC01",
         "DS-164-AC02",
         "DS-164-AC03"
       ]
@@ -2523,7 +2456,6 @@
         "DS-165-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-165-AC01",
         "DS-165-AC02",
         "DS-165-AC03"
       ]
@@ -2538,7 +2470,6 @@
         "DS-166-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-166-AC01",
         "DS-166-AC02",
         "DS-166-AC03"
       ]
@@ -2553,7 +2484,6 @@
         "DS-167-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-167-AC01",
         "DS-167-AC02",
         "DS-167-AC03"
       ]
@@ -2568,7 +2498,6 @@
         "DS-168-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-168-AC01",
         "DS-168-AC02",
         "DS-168-AC03"
       ]
@@ -2583,7 +2512,6 @@
         "DS-169-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-169-AC01",
         "DS-169-AC02",
         "DS-169-AC03"
       ]
@@ -2598,7 +2526,6 @@
         "DS-170-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-170-AC01",
         "DS-170-AC02",
         "DS-170-AC03"
       ]
@@ -2613,7 +2540,6 @@
         "DS-171-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-171-AC01",
         "DS-171-AC02",
         "DS-171-AC03"
       ]
@@ -2628,7 +2554,6 @@
         "DS-172-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-172-AC01",
         "DS-172-AC02",
         "DS-172-AC03"
       ]
@@ -2643,7 +2568,6 @@
         "DS-173-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-173-AC01",
         "DS-173-AC02",
         "DS-173-AC03"
       ]
@@ -2658,7 +2582,6 @@
         "DS-174-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-174-AC01",
         "DS-174-AC02",
         "DS-174-AC03"
       ]
@@ -2673,7 +2596,6 @@
         "DS-175-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-175-AC01",
         "DS-175-AC02",
         "DS-175-AC03"
       ]
@@ -2688,7 +2610,6 @@
         "DS-176-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-176-AC01",
         "DS-176-AC02",
         "DS-176-AC03"
       ]
@@ -2703,7 +2624,6 @@
         "DS-177-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-177-AC01",
         "DS-177-AC02",
         "DS-177-AC03"
       ]
@@ -2718,7 +2638,6 @@
         "DS-178-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-178-AC01",
         "DS-178-AC02",
         "DS-178-AC03"
       ]
@@ -2733,7 +2652,6 @@
         "DS-179-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-179-AC01",
         "DS-179-AC02",
         "DS-179-AC03"
       ]
@@ -2748,7 +2666,6 @@
         "DS-180-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-180-AC01",
         "DS-180-AC02",
         "DS-180-AC03"
       ]
@@ -2763,7 +2680,6 @@
         "DS-181-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-181-AC01",
         "DS-181-AC02",
         "DS-181-AC03"
       ]
@@ -2778,7 +2694,6 @@
         "DS-182-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-182-AC01",
         "DS-182-AC02",
         "DS-182-AC03"
       ]
@@ -2793,7 +2708,6 @@
         "DS-183-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-183-AC01",
         "DS-183-AC02",
         "DS-183-AC03"
       ]
@@ -2808,7 +2722,6 @@
         "DS-184-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-184-AC01",
         "DS-184-AC02",
         "DS-184-AC03"
       ]
@@ -2823,7 +2736,6 @@
         "DS-185-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-185-AC01",
         "DS-185-AC02",
         "DS-185-AC03"
       ]
@@ -2838,7 +2750,6 @@
         "DS-186-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-186-AC01",
         "DS-186-AC02",
         "DS-186-AC03"
       ]
@@ -2853,7 +2764,6 @@
         "DS-187-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-187-AC01",
         "DS-187-AC02",
         "DS-187-AC03"
       ]
@@ -2868,7 +2778,6 @@
         "DS-188-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-188-AC01",
         "DS-188-AC02",
         "DS-188-AC03"
       ]
@@ -2883,7 +2792,6 @@
         "DS-189-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-189-AC01",
         "DS-189-AC02",
         "DS-189-AC03"
       ]
@@ -2898,7 +2806,6 @@
         "DS-190-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-190-AC01",
         "DS-190-AC02",
         "DS-190-AC03"
       ]
@@ -2913,7 +2820,6 @@
         "DS-191-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-191-AC01",
         "DS-191-AC02",
         "DS-191-AC03"
       ]
@@ -2928,7 +2834,6 @@
         "DS-192-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-192-AC01",
         "DS-192-AC02",
         "DS-192-AC03"
       ]
@@ -2943,7 +2848,6 @@
         "DS-193-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-193-AC01",
         "DS-193-AC02",
         "DS-193-AC03"
       ]
@@ -2958,7 +2862,6 @@
         "DS-194-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-194-AC01",
         "DS-194-AC02",
         "DS-194-AC03"
       ]
@@ -2973,7 +2876,6 @@
         "DS-195-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-195-AC01",
         "DS-195-AC02",
         "DS-195-AC03"
       ]
@@ -2988,7 +2890,6 @@
         "DS-196-AC03"
       ],
       "acceptance_criteria_ids": [
-        "DS-196-AC01",
         "DS-196-AC02",
         "DS-196-AC03"
       ]
@@ -3003,9 +2904,7 @@
         "FR-001-AC03"
       ],
       "acceptance_criteria_ids": [
-        "FR-001-AC01",
-        "FR-001-AC02",
-        "FR-001-AC03"
+        "FR-001-AC01"
       ]
     },
     {
@@ -3018,9 +2917,7 @@
         "FR-002-AC03"
       ],
       "acceptance_criteria_ids": [
-        "FR-002-AC01",
-        "FR-002-AC02",
-        "FR-002-AC03"
+        "FR-002-AC01"
       ]
     },
     {
@@ -3033,9 +2930,7 @@
         "FR-003-AC03"
       ],
       "acceptance_criteria_ids": [
-        "FR-003-AC01",
-        "FR-003-AC02",
-        "FR-003-AC03"
+        "FR-003-AC01"
       ]
     },
     {
@@ -3048,9 +2943,7 @@
         "FR-004-AC03"
       ],
       "acceptance_criteria_ids": [
-        "FR-004-AC01",
-        "FR-004-AC02",
-        "FR-004-AC03"
+        "FR-004-AC01"
       ]
     },
     {
@@ -3063,9 +2956,7 @@
         "FR-005-AC03"
       ],
       "acceptance_criteria_ids": [
-        "FR-005-AC01",
-        "FR-005-AC02",
-        "FR-005-AC03"
+        "FR-005-AC01"
       ]
     },
     {
@@ -3078,9 +2969,7 @@
         "FR-006-AC03"
       ],
       "acceptance_criteria_ids": [
-        "FR-006-AC01",
-        "FR-006-AC02",
-        "FR-006-AC03"
+        "FR-006-AC01"
       ]
     },
     {
@@ -3093,9 +2982,7 @@
         "FR-007-AC03"
       ],
       "acceptance_criteria_ids": [
-        "FR-007-AC01",
-        "FR-007-AC02",
-        "FR-007-AC03"
+        "FR-007-AC01"
       ]
     },
     {
@@ -3108,9 +2995,7 @@
         "FR-008-AC03"
       ],
       "acceptance_criteria_ids": [
-        "FR-008-AC01",
-        "FR-008-AC02",
-        "FR-008-AC03"
+        "FR-008-AC01"
       ]
     },
     {
@@ -3123,7 +3008,6 @@
         "FR-009-AC03"
       ],
       "acceptance_criteria_ids": [
-        "FR-009-AC01",
         "FR-009-AC02",
         "FR-009-AC03"
       ]
@@ -3138,7 +3022,6 @@
         "FR-010-AC03"
       ],
       "acceptance_criteria_ids": [
-        "FR-010-AC01",
         "FR-010-AC02",
         "FR-010-AC03"
       ]
@@ -3153,7 +3036,6 @@
         "FR-011-AC03"
       ],
       "acceptance_criteria_ids": [
-        "FR-011-AC01",
         "FR-011-AC02",
         "FR-011-AC03"
       ]
@@ -3168,7 +3050,6 @@
         "FR-012-AC03"
       ],
       "acceptance_criteria_ids": [
-        "FR-012-AC01",
         "FR-012-AC02",
         "FR-012-AC03"
       ]
@@ -3183,7 +3064,6 @@
         "FR-013-AC03"
       ],
       "acceptance_criteria_ids": [
-        "FR-013-AC01",
         "FR-013-AC02",
         "FR-013-AC03"
       ]
@@ -3198,7 +3078,6 @@
         "FR-014-AC03"
       ],
       "acceptance_criteria_ids": [
-        "FR-014-AC01",
         "FR-014-AC02",
         "FR-014-AC03"
       ]
@@ -3213,7 +3092,6 @@
         "FR-015-AC03"
       ],
       "acceptance_criteria_ids": [
-        "FR-015-AC01",
         "FR-015-AC02",
         "FR-015-AC03"
       ]
@@ -3363,7 +3241,6 @@
         "NFR-001-AC03"
       ],
       "acceptance_criteria_ids": [
-        "NFR-001-AC01",
         "NFR-001-AC02",
         "NFR-001-AC03"
       ]
@@ -3378,7 +3255,6 @@
         "NFR-002-AC03"
       ],
       "acceptance_criteria_ids": [
-        "NFR-002-AC01",
         "NFR-002-AC02",
         "NFR-002-AC03"
       ]
@@ -3453,9 +3329,7 @@
         "NFR-CO-001-AC03"
       ],
       "acceptance_criteria_ids": [
-        "NFR-CO-001-AC01",
-        "NFR-CO-001-AC02",
-        "NFR-CO-001-AC03"
+        "NFR-CO-001-AC01"
       ]
     },
     {
@@ -3468,9 +3342,7 @@
         "NFR-CO-002-AC03"
       ],
       "acceptance_criteria_ids": [
-        "NFR-CO-002-AC01",
-        "NFR-CO-002-AC02",
-        "NFR-CO-002-AC03"
+        "NFR-CO-002-AC01"
       ]
     },
     {
@@ -3483,9 +3355,7 @@
         "NFR-FL-001-AC03"
       ],
       "acceptance_criteria_ids": [
-        "NFR-FL-001-AC01",
-        "NFR-FL-001-AC02",
-        "NFR-FL-001-AC03"
+        "NFR-FL-001-AC01"
       ]
     },
     {
@@ -3498,9 +3368,7 @@
         "NFR-FL-002-AC03"
       ],
       "acceptance_criteria_ids": [
-        "NFR-FL-002-AC01",
-        "NFR-FL-002-AC02",
-        "NFR-FL-002-AC03"
+        "NFR-FL-002-AC01"
       ]
     },
     {
@@ -3513,9 +3381,7 @@
         "NFR-IC-001-AC03"
       ],
       "acceptance_criteria_ids": [
-        "NFR-IC-001-AC01",
-        "NFR-IC-001-AC02",
-        "NFR-IC-001-AC03"
+        "NFR-IC-001-AC01"
       ]
     },
     {
@@ -3528,9 +3394,7 @@
         "NFR-MA-001-AC03"
       ],
       "acceptance_criteria_ids": [
-        "NFR-MA-001-AC01",
-        "NFR-MA-001-AC02",
-        "NFR-MA-001-AC03"
+        "NFR-MA-001-AC01"
       ]
     },
     {
@@ -3543,9 +3407,7 @@
         "NFR-MA-002-AC03"
       ],
       "acceptance_criteria_ids": [
-        "NFR-MA-002-AC01",
-        "NFR-MA-002-AC02",
-        "NFR-MA-002-AC03"
+        "NFR-MA-002-AC01"
       ]
     },
     {
@@ -3558,9 +3420,7 @@
         "NFR-MA-003-AC03"
       ],
       "acceptance_criteria_ids": [
-        "NFR-MA-003-AC01",
-        "NFR-MA-003-AC02",
-        "NFR-MA-003-AC03"
+        "NFR-MA-003-AC01"
       ]
     },
     {
@@ -3573,9 +3433,7 @@
         "NFR-MA-004-AC03"
       ],
       "acceptance_criteria_ids": [
-        "NFR-MA-004-AC01",
-        "NFR-MA-004-AC02",
-        "NFR-MA-004-AC03"
+        "NFR-MA-004-AC01"
       ]
     },
     {
@@ -3588,9 +3446,7 @@
         "NFR-PE-001-AC03"
       ],
       "acceptance_criteria_ids": [
-        "NFR-PE-001-AC01",
-        "NFR-PE-001-AC02",
-        "NFR-PE-001-AC03"
+        "NFR-PE-001-AC01"
       ]
     },
     {
@@ -3604,8 +3460,7 @@
       ],
       "acceptance_criteria_ids": [
         "NFR-RE-001-AC01",
-        "NFR-RE-001-AC02",
-        "NFR-RE-001-AC03"
+        "NFR-RE-001-AC02"
       ]
     },
     {
@@ -3619,8 +3474,7 @@
       ],
       "acceptance_criteria_ids": [
         "NFR-RE-002-AC01",
-        "NFR-RE-002-AC02",
-        "NFR-RE-002-AC03"
+        "NFR-RE-002-AC02"
       ]
     },
     {
@@ -3633,9 +3487,7 @@
         "NFR-RE-003-AC03"
       ],
       "acceptance_criteria_ids": [
-        "NFR-RE-003-AC01",
-        "NFR-RE-003-AC02",
-        "NFR-RE-003-AC03"
+        "NFR-RE-003-AC01"
       ]
     },
     {
@@ -3648,9 +3500,7 @@
         "NFR-SA-001-AC03"
       ],
       "acceptance_criteria_ids": [
-        "NFR-SA-001-AC01",
-        "NFR-SA-001-AC02",
-        "NFR-SA-001-AC03"
+        "NFR-SA-001-AC01"
       ]
     },
     {
@@ -3663,9 +3513,7 @@
         "NFR-SA-002-AC03"
       ],
       "acceptance_criteria_ids": [
-        "NFR-SA-002-AC01",
-        "NFR-SA-002-AC02",
-        "NFR-SA-002-AC03"
+        "NFR-SA-002-AC01"
       ]
     },
     {
@@ -3679,8 +3527,7 @@
       ],
       "acceptance_criteria_ids": [
         "NFR-SE-001-AC01",
-        "NFR-SE-001-AC02",
-        "NFR-SE-001-AC03"
+        "NFR-SE-001-AC02"
       ]
     },
     {
@@ -3693,9 +3540,7 @@
         "NFR-SE-002-AC03"
       ],
       "acceptance_criteria_ids": [
-        "NFR-SE-002-AC01",
-        "NFR-SE-002-AC02",
-        "NFR-SE-002-AC03"
+        "NFR-SE-002-AC01"
       ]
     },
     {
@@ -3708,9 +3553,7 @@
         "NFR-SE-003-AC03"
       ],
       "acceptance_criteria_ids": [
-        "NFR-SE-003-AC01",
-        "NFR-SE-003-AC02",
-        "NFR-SE-003-AC03"
+        "NFR-SE-003-AC01"
       ]
     },
     {
@@ -3723,9 +3566,7 @@
         "NFR-SE-004-AC03"
       ],
       "acceptance_criteria_ids": [
-        "NFR-SE-004-AC01",
-        "NFR-SE-004-AC02",
-        "NFR-SE-004-AC03"
+        "NFR-SE-004-AC01"
       ]
     },
     {
@@ -3738,9 +3579,7 @@
         "NFR-SE-005-AC03"
       ],
       "acceptance_criteria_ids": [
-        "NFR-SE-005-AC01",
-        "NFR-SE-005-AC02",
-        "NFR-SE-005-AC03"
+        "NFR-SE-005-AC01"
       ]
     },
     {
@@ -3753,9 +3592,7 @@
         "SPID-FR-001-AC03"
       ],
       "acceptance_criteria_ids": [
-        "SPID-FR-001-AC01",
-        "SPID-FR-001-AC02",
-        "SPID-FR-001-AC03"
+        "SPID-FR-001-AC01"
       ]
     },
     {
@@ -3768,9 +3605,7 @@
         "SPID-FR-002-AC03"
       ],
       "acceptance_criteria_ids": [
-        "SPID-FR-002-AC01",
-        "SPID-FR-002-AC02",
-        "SPID-FR-002-AC03"
+        "SPID-FR-002-AC01"
       ]
     },
     {
@@ -3783,9 +3618,7 @@
         "SPID-FR-003-AC03"
       ],
       "acceptance_criteria_ids": [
-        "SPID-FR-003-AC01",
-        "SPID-FR-003-AC02",
-        "SPID-FR-003-AC03"
+        "SPID-FR-003-AC01"
       ]
     },
     {
@@ -3798,9 +3631,7 @@
         "SPID-FR-004-AC03"
       ],
       "acceptance_criteria_ids": [
-        "SPID-FR-004-AC01",
-        "SPID-FR-004-AC02",
-        "SPID-FR-004-AC03"
+        "SPID-FR-004-AC01"
       ]
     },
     {
@@ -3813,9 +3644,7 @@
         "SPID-FR-005-AC03"
       ],
       "acceptance_criteria_ids": [
-        "SPID-FR-005-AC01",
-        "SPID-FR-005-AC02",
-        "SPID-FR-005-AC03"
+        "SPID-FR-005-AC01"
       ]
     },
     {
@@ -3828,9 +3657,7 @@
         "SPID-FR-006-AC03"
       ],
       "acceptance_criteria_ids": [
-        "SPID-FR-006-AC01",
-        "SPID-FR-006-AC02",
-        "SPID-FR-006-AC03"
+        "SPID-FR-006-AC01"
       ]
     },
     {
@@ -3843,9 +3670,7 @@
         "SPID-FR-007-AC03"
       ],
       "acceptance_criteria_ids": [
-        "SPID-FR-007-AC01",
-        "SPID-FR-007-AC02",
-        "SPID-FR-007-AC03"
+        "SPID-FR-007-AC01"
       ]
     },
     {
@@ -3858,9 +3683,7 @@
         "SPID-FR-008-AC03"
       ],
       "acceptance_criteria_ids": [
-        "SPID-FR-008-AC01",
-        "SPID-FR-008-AC02",
-        "SPID-FR-008-AC03"
+        "SPID-FR-008-AC01"
       ]
     },
     {
@@ -3873,9 +3696,7 @@
         "SPID-FR-009-AC03"
       ],
       "acceptance_criteria_ids": [
-        "SPID-FR-009-AC01",
-        "SPID-FR-009-AC02",
-        "SPID-FR-009-AC03"
+        "SPID-FR-009-AC01"
       ]
     },
     {
@@ -3888,9 +3709,7 @@
         "SPID-FR-010-AC03"
       ],
       "acceptance_criteria_ids": [
-        "SPID-FR-010-AC01",
-        "SPID-FR-010-AC02",
-        "SPID-FR-010-AC03"
+        "SPID-FR-010-AC01"
       ]
     },
     {
@@ -3903,9 +3722,7 @@
         "SPID-FR-011-AC03"
       ],
       "acceptance_criteria_ids": [
-        "SPID-FR-011-AC01",
-        "SPID-FR-011-AC02",
-        "SPID-FR-011-AC03"
+        "SPID-FR-011-AC01"
       ]
     },
     {
@@ -3918,9 +3735,7 @@
         "SPID-FR-012-AC03"
       ],
       "acceptance_criteria_ids": [
-        "SPID-FR-012-AC01",
-        "SPID-FR-012-AC02",
-        "SPID-FR-012-AC03"
+        "SPID-FR-012-AC01"
       ]
     },
     {
@@ -3933,9 +3748,7 @@
         "SPID-FR-013-AC03"
       ],
       "acceptance_criteria_ids": [
-        "SPID-FR-013-AC01",
-        "SPID-FR-013-AC02",
-        "SPID-FR-013-AC03"
+        "SPID-FR-013-AC01"
       ]
     },
     {
@@ -3948,9 +3761,7 @@
         "SPID-FR-014-AC03"
       ],
       "acceptance_criteria_ids": [
-        "SPID-FR-014-AC01",
-        "SPID-FR-014-AC02",
-        "SPID-FR-014-AC03"
+        "SPID-FR-014-AC01"
       ]
     },
     {
@@ -3963,9 +3774,7 @@
         "SPID-FR-015-AC03"
       ],
       "acceptance_criteria_ids": [
-        "SPID-FR-015-AC01",
-        "SPID-FR-015-AC02",
-        "SPID-FR-015-AC03"
+        "SPID-FR-015-AC01"
       ]
     },
     {
@@ -3978,9 +3787,7 @@
         "SPID-FR-016-AC03"
       ],
       "acceptance_criteria_ids": [
-        "SPID-FR-016-AC01",
-        "SPID-FR-016-AC02",
-        "SPID-FR-016-AC03"
+        "SPID-FR-016-AC01"
       ]
     },
     {
@@ -3993,9 +3800,7 @@
         "SPID-NFR-001-AC03"
       ],
       "acceptance_criteria_ids": [
-        "SPID-NFR-001-AC01",
-        "SPID-NFR-001-AC02",
-        "SPID-NFR-001-AC03"
+        "SPID-NFR-001-AC01"
       ]
     },
     {
@@ -4008,9 +3813,7 @@
         "SPID-NFR-002-AC03"
       ],
       "acceptance_criteria_ids": [
-        "SPID-NFR-002-AC01",
-        "SPID-NFR-002-AC02",
-        "SPID-NFR-002-AC03"
+        "SPID-NFR-002-AC01"
       ]
     }
   ]

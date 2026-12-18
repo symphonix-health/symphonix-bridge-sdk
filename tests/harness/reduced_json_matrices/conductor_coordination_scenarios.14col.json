@@ -13493,7 +13493,6 @@
           "expected_auth_result": "ALLOW"
         },
         "acceptance_criteria_ids": [
-          "DS-001-AC01",
           "DS-001-AC02",
           "DS-001-AC03"
         ],

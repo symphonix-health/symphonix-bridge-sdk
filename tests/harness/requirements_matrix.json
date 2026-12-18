@@ -9039,9 +9039,15 @@
       "statement_source": "reconciled_from_repo_srs_table",
       "acceptance_criteria": [
         {
-          "ac_id": "FR-BSDK-001-AC01",
+          "ac_id": "FR-001-AC01",
+          "statement": "GIVEN FR-001 is active in symphonix-bridge-sdk, WHEN FR-001 is evaluated, THEN SDK SHALL provide a canonical FHIR R4 pivot type that source-system payloads can be mapped into is enforced.",
           "status": "active",
-          "statement": "GIVEN a governed execution environment for FR-BSDK-001, WHEN the behaviour specified by FR-BSDK-001 is exercised, THEN SDK SHALL provide a canonical FHIR R4 pivot type that source-system payloads can be mapped into."
+          "verification_method": "canonical_14_column_matrix",
+          "evidence_required": [
+            "matrix_row",
+            "repo_local_test"
+          ],
+          "matrix_row_ids": []
         }
       ]
     },
@@ -9055,9 +9061,15 @@
       "statement_source": "reconciled_from_repo_srs_table",
       "acceptance_criteria": [
         {
-          "ac_id": "FR-BSDK-002-AC01",
+          "ac_id": "FR-002-AC01",
+          "statement": "GIVEN FR-002 is active in symphonix-bridge-sdk, WHEN FR-002 is evaluated, THEN SDK SHALL emit a bridge envelope with payload, terminology, and metadata intact after pivot is enforced.",
           "status": "active",
-          "statement": "GIVEN a governed execution environment for FR-BSDK-002, WHEN the behaviour specified by FR-BSDK-002 is exercised, THEN SDK SHALL emit a bridge envelope with payload, terminology, and metadata intact after pivot."
+          "verification_method": "canonical_14_column_matrix",
+          "evidence_required": [
+            "matrix_row",
+            "repo_local_test"
+          ],
+          "matrix_row_ids": []
         }
       ]
     },
@@ -9071,9 +9083,15 @@
       "statement_source": "reconciled_from_repo_srs_table",
       "acceptance_criteria": [
         {
-          "ac_id": "FR-BSDK-003-AC01",
+          "ac_id": "FR-003-AC01",
+          "statement": "GIVEN FR-003 is active in symphonix-bridge-sdk, WHEN FR-003 is evaluated, THEN SDK SHALL validate required payload, terminology, and metadata fields on every envelope is enforced.",
           "status": "active",
-          "statement": "GIVEN a governed execution environment for FR-BSDK-003, WHEN the behaviour specified by FR-BSDK-003 is exercised, THEN SDK SHALL validate required payload, terminology, and metadata fields on every envelope."
+          "verification_method": "canonical_14_column_matrix",
+          "evidence_required": [
+            "matrix_row",
+            "repo_local_test"
+          ],
+          "matrix_row_ids": []
         }
       ]
     },
@@ -9087,9 +9105,15 @@
       "statement_source": "reconciled_from_repo_srs_table",
       "acceptance_criteria": [
         {
-          "ac_id": "FR-BSDK-004-AC01",
+          "ac_id": "FR-004-AC01",
+          "statement": "GIVEN FR-004 is active in symphonix-bridge-sdk, WHEN FR-004 is evaluated, THEN SDK SHALL enable any-to-any adapter translation via the canonical pivot without pairwise mapping between every service pair is enforced.",
           "status": "active",
-          "statement": "GIVEN a governed execution environment for FR-BSDK-004, WHEN the behaviour specified by FR-BSDK-004 is exercised, THEN SDK SHALL enable any-to-any adapter translation via the canonical pivot without pairwise mapping between every service pair."
+          "verification_method": "canonical_14_column_matrix",
+          "evidence_required": [
+            "matrix_row",
+            "repo_local_test"
+          ],
+          "matrix_row_ids": []
         }
       ]
     },
@@ -9103,9 +9127,15 @@
       "statement_source": "reconciled_from_repo_srs_table",
       "acceptance_criteria": [
         {
-          "ac_id": "FR-BSDK-005-AC01",
+          "ac_id": "FR-005-AC01",
+          "statement": "GIVEN FR-005 is active in symphonix-bridge-sdk, WHEN FR-005 is evaluated, THEN SDK SHALL check FHIR R4 profile conformance and return a conformant envelope OR a validation failure is enforced.",
           "status": "active",
-          "statement": "GIVEN a governed execution environment for FR-BSDK-005, WHEN the behaviour specified by FR-BSDK-005 is exercised, THEN SDK SHALL check FHIR R4 profile conformance and return a conformant envelope OR a validation failure."
+          "verification_method": "canonical_14_column_matrix",
+          "evidence_required": [
+            "matrix_row",
+            "repo_local_test"
+          ],
+          "matrix_row_ids": []
         }
       ]
     },
@@ -9119,9 +9149,15 @@
       "statement_source": "reconciled_from_repo_srs_table",
       "acceptance_criteria": [
         {
-          "ac_id": "FR-BSDK-006-AC01",
+          "ac_id": "FR-006-AC01",
+          "statement": "GIVEN FR-006 is active in symphonix-bridge-sdk, WHEN FR-006 is evaluated, THEN SDK SHALL document a FHIR R5 transition plan keeping R4 behaviour stable while documenting future compatibility work is enforced.",
           "status": "active",
-          "statement": "GIVEN a governed execution environment for FR-BSDK-006, WHEN the behaviour specified by FR-BSDK-006 is exercised, THEN SDK SHALL document a FHIR R5 transition plan keeping R4 behaviour stable while documenting future compatibility work."
+          "verification_method": "canonical_14_column_matrix",
+          "evidence_required": [
+            "matrix_row",
+            "repo_local_test"
+          ],
+          "matrix_row_ids": []
         }
       ]
     },
@@ -9135,9 +9171,15 @@
       "statement_source": "reconciled_from_repo_srs_table",
       "acceptance_criteria": [
         {
-          "ac_id": "FR-BSDK-007-AC01",
+          "ac_id": "FR-007-AC01",
+          "statement": "GIVEN FR-007 is active in symphonix-bridge-sdk, WHEN FR-007 is evaluated, THEN SDK SHALL trace compatibility changes through requirements and canonical scenarios is enforced.",
           "status": "active",
-          "statement": "GIVEN a governed execution environment for FR-BSDK-007, WHEN the behaviour specified by FR-BSDK-007 is exercised, THEN SDK SHALL trace compatibility changes through requirements and canonical scenarios."
+          "verification_method": "canonical_14_column_matrix",
+          "evidence_required": [
+            "matrix_row",
+            "repo_local_test"
+          ],
+          "matrix_row_ids": []
         }
       ]
     },
@@ -9151,9 +9193,15 @@
       "statement_source": "reconciled_from_repo_srs_table",
       "acceptance_criteria": [
         {
-          "ac_id": "FR-BSDK-008-AC01",
+          "ac_id": "FR-008-AC01",
+          "statement": "GIVEN FR-008 is active in symphonix-bridge-sdk, WHEN FR-008 is evaluated, THEN SDK SHALL register source and target adapters that consume the canonical pivot is enforced.",
           "status": "active",
-          "statement": "GIVEN a governed execution environment for FR-BSDK-008, WHEN the behaviour specified by FR-BSDK-008 is exercised, THEN SDK SHALL register source and target adapters that consume the canonical pivot."
+          "verification_method": "canonical_14_column_matrix",
+          "evidence_required": [
+            "matrix_row",
+            "repo_local_test"
+          ],
+          "matrix_row_ids": []
         }
       ]
     },
